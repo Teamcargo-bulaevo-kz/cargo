@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="kz.bulaevo.cargo.ScanFilterTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-10T13:52:21" hostname="runnervmr193z" time="0.005">
+  <properties/>
+  <testcase name="misreadResetsConfirmation" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.002"/>
+  <testcase name="needsTwoFramesToAccept" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="sameParcelStaysSilentOlderParcelWarns" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="cleanRemovesControlChars" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="staleFrameDoesNotConfirm" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="pickPrefersCenterAndIgnoresInvisible" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="resetForgetsCodes" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="cooldownAfterAccept" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <testcase name="shortCodesIgnored" classname="kz.bulaevo.cargo.ScanFilterTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
