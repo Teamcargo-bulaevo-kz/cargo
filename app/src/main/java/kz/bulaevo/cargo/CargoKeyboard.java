@@ -4,6 +4,7 @@ import android.Manifest;
 import android.content.BroadcastReceiver;
 import android.content.ClipData;
 import android.content.ClipDescription;
+import android.content.ActivityNotFoundException;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.content.Intent;
@@ -12,18 +13,19 @@ import android.content.pm.PackageManager;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.inputmethodservice.InputMethodService;
+import android.net.Uri;
 import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
-import android.os.SystemClock;
+import android.provider.Browser;
 import android.text.InputType;
 import android.util.Log;
-import android.view.KeyCharacterMap;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputMethodManager;
+import android.widget.Toast;
 
 import com.google.mlkit.vision.barcode.BarcodeScanner;
 import com.google.mlkit.vision.barcode.BarcodeScanning;
@@ -56,6 +58,7 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
     private boolean scannerWanted;
     private boolean cameraStarted;
     private boolean useFullScreenScanner;
+    private int sessionCount;
     private ClipboardManager clipboard;
     private ClipboardManager.OnPrimaryClipChangedListener clipListener;
     private BroadcastReceiver debugReceiver;
@@ -202,29 +205,77 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
         return true;
     }
 
-    // ================= Вкладки браузера =================
+    // ================= Кнопки-ссылки =================
 
-    void switchTab(boolean next) {
-        TabSwitchService helper = TabSwitchService.instance;
-        if (helper != null && helper.switchTab(next)) {
-            Log.i(TAG, "tab switch by gesture, next=" + next);
+    /**
+     * Открывает сохранённую ссылку в Chrome. У каждой кнопки своя вкладка:
+     * Chrome заменяет вкладку, открытую этой же кнопкой раньше, поэтому вкладки не копятся.
+     */
+    void openLink(int n) {
+        String url = prefs.linkUrl(n);
+        if (url.isEmpty()) {
+            toast("Кнопка «" + prefs.linkName(n) + "» пустая. Скопируйте адрес страницы в Chrome и зажмите эту кнопку");
             return;
         }
-        // Без помощника: сочетание Ctrl+Tab / Ctrl+Shift+Tab, как с физической клавиатуры
-        InputConnection ic = getCurrentInputConnection();
-        if (ic == null) return;
-        long t = SystemClock.uptimeMillis();
-        int dev = KeyCharacterMap.VIRTUAL_KEYBOARD;
-        int flags = KeyEvent.FLAG_SOFT_KEYBOARD | KeyEvent.FLAG_KEEP_TOUCH_MODE;
-        int ctrl = KeyEvent.META_CTRL_ON | KeyEvent.META_CTRL_LEFT_ON;
-        int meta = next ? ctrl : ctrl | KeyEvent.META_SHIFT_ON | KeyEvent.META_SHIFT_LEFT_ON;
-        ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_CTRL_LEFT, 0, ctrl, dev, 0, flags));
-        if (!next) ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_SHIFT_LEFT, 0, meta, dev, 0, flags));
-        ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_TAB, 0, meta, dev, 0, flags));
-        ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_UP, KeyEvent.KEYCODE_TAB, 0, meta, dev, 0, flags));
-        if (!next) ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_UP, KeyEvent.KEYCODE_SHIFT_LEFT, 0, ctrl, dev, 0, flags));
-        ic.sendKeyEvent(new KeyEvent(t, t, KeyEvent.ACTION_UP, KeyEvent.KEYCODE_CTRL_LEFT, 0, 0, dev, 0, flags));
-        Log.i(TAG, "tab switch by Ctrl+Tab, next=" + next);
+        Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+        i.addCategory(Intent.CATEGORY_BROWSABLE);
+        i.putExtra(Browser.EXTRA_APPLICATION_ID, getPackageName() + ".link" + n);
+        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        i.setPackage("com.android.chrome");
+        String via = "chrome";
+        try {
+            startActivity(i);
+        } catch (ActivityNotFoundException e) {
+            i.setPackage(null);
+            via = "default";
+            try {
+                startActivity(i);
+            } catch (ActivityNotFoundException e2) {
+                Log.w(TAG, "link: no browser for " + url);
+                toast("Не найден браузер для ссылки");
+                return;
+            }
+        } catch (Exception e) {
+            Log.w(TAG, "link failed: " + e);
+            toast("Не удалось открыть ссылку");
+            return;
+        }
+        Log.i(TAG, "link opened: " + n + " " + url + " via " + via);
+    }
+
+    /** Долгое нажатие на кнопку-ссылку: запомнить скопированный адрес. */
+    void saveLinkFromClipboard(int n) {
+        String text = null;
+        try {
+            ClipData clip = clipboard != null ? clipboard.getPrimaryClip() : null;
+            if (clip != null && clip.getItemCount() > 0) {
+                CharSequence t = clip.getItemAt(0).coerceToText(this);
+                if (t != null) text = t.toString().trim();
+            }
+        } catch (Exception ignored) {
+        }
+        String url = normalizeUrl(text);
+        if (url == null) {
+            toast("Сначала скопируйте адрес страницы в Chrome (нажать на адресную строку → копировать), потом зажмите кнопку");
+            return;
+        }
+        prefs.setLink(n, prefs.linkName(n), url);
+        if (kb != null) kb.refreshLinks();
+        toast("Кнопка «" + prefs.linkName(n) + "» → " + url);
+        Log.i(TAG, "link saved: " + n + " " + url);
+    }
+
+    static String normalizeUrl(String text) {
+        if (text == null) return null;
+        String t = text.trim();
+        if (t.isEmpty() || t.contains(" ") || t.contains("\n")) return null;
+        if (t.startsWith("http://") || t.startsWith("https://")) return t;
+        if (t.matches("^[A-Za-z0-9.-]+\\.[A-Za-z]{2,}(/.*)?$")) return "https://" + t;
+        return null;
+    }
+
+    private void toast(String text) {
+        Toast.makeText(this, text, Toast.LENGTH_LONG).show();
     }
 
     // ================= Сканер =================
@@ -251,6 +302,7 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
         if (scanner != null && scanner.isRunning()) return;
         kb.setScanStatus("Включаю камеру…", KeyboardView.STATUS_INFO);
         cameraStarted = false;
+        sessionCount = 0;
         life.resume();
         scanner = new ScannerController(this, life, kb.preview(), prefs, this);
         scanner.start();
@@ -261,7 +313,19 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
     void closeScanner() {
         scannerWanted = false;
         stopCamera();
-        if (kb != null) kb.showKeys();
+        if (kb == null) return;
+        if (KeyboardView.isNumberField(getCurrentInputEditorInfo())) kb.showKeys();
+        else kb.showLetters();
+    }
+
+    /** Одиночный режим: после скана — сразу крупные цифры для веса. */
+    private void finishSingleScan() {
+        scannerWanted = false;
+        stopCamera();
+        if (kb != null) {
+            kb.showNumpad();
+            Log.i(TAG, "numpad shown after single scan");
+        }
     }
 
     private void stopCamera() {
@@ -316,15 +380,15 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
         if (beep) feedback.ok();
         history.add(code, true);
         boolean ok = deliver(code, prefs.get(Prefs.ENTER));
+        if (ok) sessionCount++;
         if (kb != null) {
             kb.refreshChips(history.items());
             kb.flash(true);
-            String n = scanner != null ? "   · " + scanner.count() : "";
-            if (ok) kb.setScanStatus("✓ " + code + n, KeyboardView.STATUS_OK);
+            if (ok) kb.setScanStatus("✓ " + code + "   · " + sessionCount, KeyboardView.STATUS_OK);
             else kb.setScanStatus("Нет поля ввода — код в списке сверху", KeyboardView.STATUS_WARN);
         }
         if (beep && !prefs.get(Prefs.SERIES) && kb != null && kb.isScannerShown()) {
-            main.postDelayed(this::closeScanner, 400);
+            main.postDelayed(this::finishSingleScan, 450);
         }
     }
 
@@ -429,8 +493,15 @@ public class CargoKeyboard extends InputMethodService implements ScannerControll
             case "scan_close":
                 closeScanner();
                 break;
-            case "tab_next":
-                switchTab(true);
+            case "series":
+                prefs.set(Prefs.SERIES, i.getBooleanExtra("on", true));
+                break;
+            case "set_link":
+                prefs.setLink(i.getIntExtra("n", 1), i.getStringExtra("name"), i.getStringExtra("url"));
+                if (kb != null) kb.refreshLinks();
+                break;
+            case "link":
+                openLink(i.getIntExtra("n", 1));
                 break;
             case "lang":
                 if (kb != null) kb.cycleLang();

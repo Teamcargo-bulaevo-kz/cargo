@@ -23,6 +23,7 @@ import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.Switch;
 import android.widget.TextView;
+import android.widget.Toast;
 
 /** Экран настройки и проверки клавиатуры. */
 public class MainActivity extends Activity {
@@ -36,7 +37,9 @@ public class MainActivity extends Activity {
     private ClipHistory history;
     private EditText testField;
     private TextView results;
-    private TextView stIme, stSel, stCam, stTabs;
+    private TextView stIme, stSel, stCam;
+    private final EditText[] linkName = new EditText[3];
+    private final EditText[] linkUrl = new EditText[3];
     private final StringBuilder received = new StringBuilder();
 
     @Override
@@ -129,10 +132,21 @@ public class MainActivity extends Activity {
         });
         stCam = status(root);
         button(root, "3. Разрешить камеру", this::askCamera);
-        stTabs = status(root);
-        button(root, "4. Кнопки ◀ ▶ для вкладок (по желанию)", () -> startSafe(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
-        root.addView(text("В пункте 4 найдите «Карго: кнопки вкладок ◀ ▶» и включите. Без этого кнопки ◀ ▶ пробуют "
-                + "сочетание Ctrl+Tab; если вкладка не переключилась — проведите пальцем влево/вправо по адресной строке Chrome.", 13, DIM));
+
+        // ---- Кнопки-ссылки ----
+        section(root, "Кнопки-ссылки (слева вверху клавиатуры)");
+        root.addView(text("Две кнопки открывают нужные страницы в Chrome, например «Принять товары» и выдачу. "
+                + "Быстрый способ: в Chrome нажмите на адресную строку → скопируйте адрес → на клавиатуре зажмите кнопку. "
+                + "Или впишите здесь:", 13, DIM));
+        for (int n = 1; n <= 2; n++) {
+            linkName[n] = field("Название кнопки " + n, prefs.linkName(n), false);
+            root.addView(linkName[n], matchWrap(dp(8)));
+            linkUrl[n] = field("Адрес, например https://nord-cargo.kz/admin/...", prefs.linkUrl(n), true);
+            root.addView(linkUrl[n], matchWrap(dp(4)));
+        }
+        button(root, "Сохранить кнопки-ссылки", this::saveLinks);
+        root.addView(text("Каждая кнопка открывает свою вкладку и при повторном нажатии загружает страницу заново "
+                + "(как закладка). Поэтому сначала сохраните принятое, потом переключайтесь.", 13, DIM));
 
         // ---- Как пользоваться ----
         section(root, "Как пользоваться");
@@ -140,7 +154,10 @@ public class MainActivity extends Activity {
                 + "по очереди. Каждый код вставится и нажмётся Enter (зелёная вспышка и писк).\n"
                 + "• Тот же код второй раз не вставится (оранжевая вспышка «Уже добавлен»).\n"
                 + "• Плашки сверху — быстрая вставка: тап — вставить, долгое нажатие — вставить и Enter.\n"
-                + "• ◀ ▶ — соседняя вкладка браузера. Если сканер был открыт, он сам откроется в новом поле.\n"
+                + "• Режим «Один» (кнопка справа на камере): после скана камера закрывается и сразу открываются "
+                + "крупные цифры — вводить вес. В режиме «Серия» камера остаётся для следующих посылок.\n"
+                + "• Кнопки «Приём» / «Выдача» слева вверху — открыть нужную страницу. Если сканер был открыт, "
+                + "он сам откроется в новом поле.\n"
                 + "• Справа на камере: 🔦 фонарик, ×2 приближение, «Серия/Один», «⏎ да/нет», ⌨ назад к буквам. "
                 + "Тап по картинке — фокус.\n"
                 + "• Долгое нажатие на 🌐 или ⚙ — переключиться на другую клавиатуру.", 14, TEXT));
@@ -187,17 +204,45 @@ public class MainActivity extends Activity {
         String def = Settings.Secure.getString(getContentResolver(), Settings.Secure.DEFAULT_INPUT_METHOD);
         boolean selected = def != null && def.startsWith(getPackageName() + "/");
         boolean cam = checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED;
-        String a11y = Settings.Secure.getString(getContentResolver(), Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
-        boolean tabs = a11y != null && a11y.contains(getPackageName() + "/");
         setStatus(stIme, enabled, "Клавиатура включена", "Клавиатура ещё не включена");
         setStatus(stSel, selected, "«Карго» выбрана основной", "«Карго» не выбрана основной");
         setStatus(stCam, cam, "Камера разрешена", "Камера не разрешена");
-        setStatus(stTabs, tabs, "Помощник вкладок включён", "Помощник вкладок выключен (не обязательно)");
     }
 
     private void setStatus(TextView v, boolean ok, String yes, String no) {
         v.setText((ok ? "✅ " : "⬜ ") + (ok ? yes : no));
-        v.setTextColor(ok ? 0xFF7CF0A6 : (v == stTabs ? DIM : RED));
+        v.setTextColor(ok ? 0xFF7CF0A6 : RED);
+    }
+
+    private void saveLinks() {
+        StringBuilder bad = new StringBuilder();
+        for (int n = 1; n <= 2; n++) {
+            String raw = linkUrl[n].getText().toString().trim();
+            String url = raw.isEmpty() ? "" : CargoKeyboard.normalizeUrl(raw);
+            if (url == null) {
+                bad.append(n).append(' ');
+                continue;
+            }
+            prefs.setLink(n, linkName[n].getText().toString(), url);
+            linkUrl[n].setText(url);
+        }
+        Toast.makeText(this, bad.length() == 0 ? "Кнопки сохранены"
+                : "Не похоже на адрес страницы: кнопка " + bad.toString().trim(), Toast.LENGTH_LONG).show();
+    }
+
+    private EditText field(String hint, String value, boolean url) {
+        EditText e = new EditText(this);
+        e.setSingleLine(true);
+        e.setHint(hint);
+        e.setText(value);
+        e.setInputType(url ? InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI
+                : InputType.TYPE_CLASS_TEXT);
+        e.setTextColor(TEXT);
+        e.setHintTextColor(DIM);
+        e.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        e.setBackground(Ui.round(CARD, dp(10)));
+        e.setPadding(dp(12), dp(10), dp(12), dp(10));
+        return e;
     }
 
     private void askCamera() {

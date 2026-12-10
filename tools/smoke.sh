@@ -56,16 +56,31 @@ check "decoded code -> field + Enter" "CargoTest: received: CARGO-SELFTEST-42" 1
 sleep 1
 shot 05_after_decode
 
-dbg --es cmd tab_next
-sleep 2
+# Режим «Один»: после скана камера закрывается и открываются крупные цифры (вес)
 dbg --es cmd scan_close
+sleep 1
+dbg --es cmd series --ez on false
+dbg --es cmd scan_open
+sleep 6
+dbg --es cmd decode_test
+check "single scan -> numpad" "numpad shown after single scan" 25
 sleep 2
-shot 06_keys_again
+shot 06_numpad_after_single
+dbg --es cmd series --ez on true
 
-adb shell input keyevent KEYCODE_BACK </dev/null
-sleep 2
-shot 07_settings_screen
+# Кнопка-ссылка открывает страницу (и система не блокирует запуск из клавиатуры)
+dbg --es cmd set_link --ei n 1 --es name Priem --es url "https://example.com/"
+sleep 1
+shot 07_link_buttons
+dbg --es cmd link --ei n 1
+check "link button opens page" "link opened: 1 https://example.com/" 10
+sleep 4
+shot 08_after_link
+if adb logcat -d 2>/dev/null | grep -q "Abort background activity starts"; then fail "link not blocked by system"; else pass "link not blocked by system"; fi
 
+adb shell am start -n "$PKG/.MainActivity" </dev/null
+sleep 3
+shot 09_settings_screen
 adb logcat -d > "$OUT/logcat.txt"
 grep -E "CargoKey|CargoTest|AndroidRuntime|CameraX|Camera2" "$OUT/logcat.txt" > "$OUT/app-log.txt" || true
 if grep -A 3 "FATAL EXCEPTION" "$OUT/logcat.txt" | grep -q "Process: $PKG"; then

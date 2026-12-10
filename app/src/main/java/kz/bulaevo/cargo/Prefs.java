@@ -35,4 +35,20 @@ final class Prefs {
     void setLang(String lang) {
         sp.edit().putString(LANG, lang).apply();
     }
+
+    /** Кнопки-ссылки на клавиатуре (1 — «Приём», 2 — «Выдача»). */
+    String linkUrl(int n) {
+        return sp.getString("link_url_" + n, "");
+    }
+
+    String linkName(int n) {
+        String def = n == 1 ? "Приём" : "Выдача";
+        String s = sp.getString("link_name_" + n, def);
+        return s == null || s.trim().isEmpty() ? def : s.trim();
+    }
+
+    void setLink(int n, String name, String url) {
+        sp.edit().putString("link_name_" + n, name == null ? "" : name.trim())
+                .putString("link_url_" + n, url == null ? "" : url.trim()).apply();
+    }
 }

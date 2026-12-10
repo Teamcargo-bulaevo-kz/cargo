@@ -3,6 +3,4 @@
     <string name="app_name">Карго-клавиатура</string>
     <string name="ime_name">Карго (сканер)</string>
     <string name="subtype_ru">Русский и English</string>
-    <string name="a11y_name">Карго: кнопки вкладок ◀ ▶</string>
-    <string name="a11y_desc">Нужно только для кнопок ◀ ▶ на Карго-клавиатуре: находит адресную строку браузера и проводит по ней пальцем, чтобы переключить вкладку. Текст с экрана не сохраняет и никуда не отправляет.</string>
 </resources>

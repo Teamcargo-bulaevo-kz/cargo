@@ -24,7 +24,7 @@ import androidx.camera.view.PreviewView;
 import java.util.List;
 
 /**
- * Вид клавиатуры: верхняя полоса (вкладки ◀ ▶, кнопка «Скан», быстрая вставка, ⚙),
+ * Вид клавиатуры: верхняя полоса (кнопки-ссылки, «Скан», быстрая вставка, ⚙),
  * под ней — либо клавиши, либо камера-сканер той же высоты.
  */
 final class KeyboardView extends LinearLayout {
@@ -54,13 +54,15 @@ final class KeyboardView extends LinearLayout {
     private final LinearLayout errorBox;
     private final TextView errorText;
     private final TextView errorButton;
-    private final TextView btnScan, btnTorch, btnZoom, btnMode, btnEnter;
+    private final TextView btnScan, btnTorch, btnZoom, btnMode, btnEnter, btnLink1, btnLink2;
     private final LinearLayout chips;
     private final HorizontalScrollView chipsScroll;
 
     private String lang;
     private boolean symbols;
     private int shift; // 0 — нет, 1 — одна заглавная, 2 — CAPS
+    private boolean numpad;       // крупные цифры (вес)
+    private boolean numpadSticky; // цифры остаются после одиночного скана, пока не нажать «АБВ»
     private long lastShiftTap;
     private Runnable errorAction;
 
@@ -88,11 +90,23 @@ final class KeyboardView extends LinearLayout {
         bar.setPadding(dp(2), 0, dp(2), 0);
         addView(bar, new LayoutParams(LayoutParams.MATCH_PARENT, dp(46)));
 
-        addBar(bar, makeKey("◀", KEY_FN, 18), dp(42), v -> ime.switchTab(false));
-        addBar(bar, makeKey("▶", KEY_FN, 18), dp(42), v -> ime.switchTab(true));
+        btnLink1 = makeKey("", KEY_FN, 13);
+        addBar(bar, btnLink1, dp(70), v -> ime.openLink(1));
+        btnLink1.setOnLongClickListener(v -> {
+            haptic(v);
+            ime.saveLinkFromClipboard(1);
+            return true;
+        });
+        btnLink2 = makeKey("", KEY_FN, 13);
+        addBar(bar, btnLink2, dp(70), v -> ime.openLink(2));
+        btnLink2.setOnLongClickListener(v -> {
+            haptic(v);
+            ime.saveLinkFromClipboard(2);
+            return true;
+        });
         btnScan = makeKey("📷 Скан", GREEN, 15);
         btnScan.setTypeface(Typeface.DEFAULT_BOLD);
-        addBar(bar, btnScan, dp(88), v -> ime.toggleScanner());
+        addBar(bar, btnScan, dp(84), v -> ime.toggleScanner());
 
         chipsScroll = new HorizontalScrollView(c);
         chipsScroll.setHorizontalScrollBarEnabled(false);
@@ -201,13 +215,32 @@ final class KeyboardView extends LinearLayout {
         scanBox.addView(errorBox, elp);
 
         updateCtl();
+        refreshLinks();
         buildKeys();
+    }
+
+    /** Подписи кнопок-ссылок; без адреса кнопка серая. */
+    void refreshLinks() {
+        setLinkButton(btnLink1, 1);
+        setLinkButton(btnLink2, 2);
+    }
+
+    private void setLinkButton(TextView b, int n) {
+        b.setText(prefs.linkName(n));
+        b.setEllipsize(TextUtils.TruncateAt.END);
+        boolean set = !prefs.linkUrl(n).isEmpty();
+        b.setTextColor(set ? TEXT : TEXT_DIM);
+        b.setBackground(Ui.button(getContext(), set ? 0xFF24405E : KEY_FN));
     }
 
     // ================= Клавиши =================
 
     private void buildKeys() {
         keys.removeAllViews();
+        if (numpad) {
+            buildNumpad();
+            return;
+        }
         LinearLayout r0 = row();
         for (int i = 0; i < DIGITS.length(); i++) addChar(r0, String.valueOf(DIGITS.charAt(i)), 1f, KEY_FN, 19);
 
@@ -239,25 +272,7 @@ final class KeyboardView extends LinearLayout {
             addSpace(r3, 0.5f);
         }
         addLetters(r3, rows[2], upper);
-        TextView del = makeKey("⌫", KEY_FN, 20);
-        addKey(r3, del, 1.5f);
-        del.setOnTouchListener((v, e) -> {
-            switch (e.getActionMasked()) {
-                case MotionEvent.ACTION_DOWN:
-                    v.setPressed(true);
-                    haptic(v);
-                    ime.deleteOne();
-                    handler.postDelayed(repeatDelete, 420);
-                    return true;
-                case MotionEvent.ACTION_UP:
-                case MotionEvent.ACTION_CANCEL:
-                    v.setPressed(false);
-                    handler.removeCallbacks(repeatDelete);
-                    return true;
-                default:
-                    return true;
-            }
-        });
+        addKey(r3, deleteKey(20), 1.5f);
 
         LinearLayout r4 = row();
         String abc = "en".equals(lang) ? "ABC" : "АБВ";
@@ -298,6 +313,70 @@ final class KeyboardView extends LinearLayout {
             haptic(v);
             ime.handleEnter();
         });
+    }
+
+    /** Крупные цифры для веса: 4 ряда на всю высоту. */
+    private void buildNumpad() {
+        String[][] digits = {{"1", "2", "3"}, {"4", "5", "6"}, {"7", "8", "9"}};
+        String[] side = {null, ".", ","};
+        for (int r = 0; r < 3; r++) {
+            LinearLayout row = weightedRow();
+            for (String d : digits[r]) addChar(row, d, 1f, KEY, 26);
+            if (side[r] == null) addKey(row, deleteKey(22), 1f);
+            else addChar(row, side[r], 1f, KEY_FN, 26);
+        }
+        LinearLayout last = weightedRow();
+        TextView abc = makeKey("en".equals(lang) ? "ABC" : "АБВ", KEY_FN, 16);
+        addKey(last, abc, 1f);
+        abc.setOnClickListener(v -> {
+            haptic(v);
+            numpad = false;
+            numpadSticky = false;
+            buildKeys();
+        });
+        addChar(last, "0", 1f, KEY, 26);
+        TextView scan = makeKey("📷", GREEN, 22);
+        addKey(last, scan, 1f);
+        scan.setOnClickListener(v -> {
+            haptic(v);
+            ime.openScanner();
+        });
+        TextView enter = makeKey("⏎", GREEN, 22);
+        addKey(last, enter, 1f);
+        enter.setOnClickListener(v -> {
+            haptic(v);
+            ime.handleEnter();
+        });
+    }
+
+    private LinearLayout weightedRow() {
+        LinearLayout r = new LinearLayout(getContext());
+        r.setOrientation(HORIZONTAL);
+        keys.addView(r, new LayoutParams(LayoutParams.MATCH_PARENT, 0, 1f));
+        return r;
+    }
+
+    /** ⌫ с автоповтором при удержании. */
+    private TextView deleteKey(int sp) {
+        TextView del = makeKey("⌫", KEY_FN, sp);
+        del.setOnTouchListener((v, e) -> {
+            switch (e.getActionMasked()) {
+                case MotionEvent.ACTION_DOWN:
+                    v.setPressed(true);
+                    haptic(v);
+                    ime.deleteOne();
+                    handler.postDelayed(repeatDelete, 420);
+                    return true;
+                case MotionEvent.ACTION_UP:
+                case MotionEvent.ACTION_CANCEL:
+                    v.setPressed(false);
+                    handler.removeCallbacks(repeatDelete);
+                    return true;
+                default:
+                    return true;
+            }
+        });
+        return del;
     }
 
     private void addLetters(LinearLayout row, String letters, boolean upper) {
@@ -410,10 +489,38 @@ final class KeyboardView extends LinearLayout {
     }
 
     void onStartInput(EditorInfo info) {
-        boolean changed = shift != 0 || symbols;
+        boolean wantNumpad = numpadSticky || isNumberField(info);
+        boolean changed = shift != 0 || symbols || wantNumpad != numpad;
         shift = 0;
         symbols = false;
+        numpad = wantNumpad;
         if (changed) buildKeys();
+        refreshLinks();
+    }
+
+    static boolean isNumberField(EditorInfo info) {
+        if (info == null) return false;
+        int cls = info.inputType & InputType.TYPE_MASK_CLASS;
+        return (cls == InputType.TYPE_CLASS_NUMBER || cls == InputType.TYPE_CLASS_PHONE) && !isPassword(info);
+    }
+
+    /** После одиночного скана: камера закрывается, сразу крупные цифры для веса. */
+    void showNumpad() {
+        numpad = true;
+        numpadSticky = true;
+        shift = 0;
+        symbols = false;
+        buildKeys();
+        showKeys();
+    }
+
+    /** Обычные буквы (после ручного закрытия камеры). */
+    void showLetters() {
+        boolean changed = numpad;
+        numpad = false;
+        numpadSticky = false;
+        if (changed) buildKeys();
+        showKeys();
     }
 
     static boolean isPassword(EditorInfo info) {
@@ -479,6 +586,7 @@ final class KeyboardView extends LinearLayout {
     }
 
     void showScanner() {
+        numpadSticky = false;
         keys.setVisibility(GONE);
         scanBox.setVisibility(VISIBLE);
         hideScanError();
