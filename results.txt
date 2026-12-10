@@ -1,0 +1,9 @@
+PASS keyboard shown
+PASS insert + Enter into field
+PASS camera inside keyboard
+PASS ML Kit reads barcode
+PASS decoded code -> field + Enter
+PASS single scan -> numpad
+PASS link button opens page
+PASS link not blocked by system
+PASS no crash

@@ -1,0 +1,140 @@
+12-10 13:54:20.930  1916  1945 I ActivityManager: Start proc 3449:kz.bulaevo.cargo/u0a116 for service {kz.bulaevo.cargo/kz.bulaevo.cargo.CargoKeyboard}
+12-10 13:54:31.604  3449  3449 I CargoKey: debug cmd: inject
+12-10 13:54:31.748  3449  3449 I CargoKey: delivered: TEST0000000001 +Enter
+12-10 13:54:31.829  3449  3449 I CargoTest: received: TEST0000000001
+12-10 13:54:34.140  3449  3449 I CargoKey: debug cmd: lang
+12-10 13:54:36.402  3449  3449 I CargoKey: debug cmd: lang
+12-10 13:54:37.445  3449  3449 I CargoKey: debug cmd: scan_open
+12-10 13:54:37.606  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:37.617  3449  3578 W CameraX : Retry init. Start time 45908 current time 46049
+12-10 13:54:37.617  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:37.617  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:37.617  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:38.144  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:38.145  3449  3578 W CameraX : Retry init. Start time 45908 current time 46578
+12-10 13:54:38.145  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:38.145  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:38.145  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:38.678  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:38.679  3449  3578 W CameraX : Retry init. Start time 45908 current time 47112
+12-10 13:54:38.679  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:38.679  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:38.679  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:39.194  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:39.195  3449  3578 W CameraX : Retry init. Start time 45908 current time 47628
+12-10 13:54:39.195  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:39.195  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:39.195  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:39.729  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:39.729  3449  3578 W CameraX : Retry init. Start time 45908 current time 48162
+12-10 13:54:39.729  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:39.729  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:39.729  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:40.244  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:40.245  3449  3578 E CameraX : The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.
+12-10 13:54:40.263  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044 ACTIVE
+12-10 13:54:40.264  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069 ACTIVE
+12-10 13:54:40.264  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] now ATTACHED
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state INITIALIZED
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Attempting to force open the camera.
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Opening camera.
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-10 13:54:40.274  1758  1758 I Camera2ClientBase: Camera 0: Opened. Client: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:54:40.297  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044 ACTIVE
+12-10 13:54:40.311  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069 ACTIVE
+12-10 13:54:40.312  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onOpened()
+12-10 13:54:40.312  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENING --> OPENED
+12-10 13:54:40.315  3449  3449 I CargoKey: camera started
+12-10 13:54:40.334  3449  3578 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-10 13:54:48.089  3449  3449 I CargoKey: debug cmd: decode_test
+12-10 13:54:48.807  3449  3449 I CargoKey: selftest decoded: CARGO-SELFTEST-42 format=1
+12-10 13:54:48.810  3449  3449 I CargoKey: delivered: CARGO-SELFTEST-42 +Enter
+12-10 13:54:48.942  3449  3449 I CargoTest: received: CARGO-SELFTEST-42
+12-10 13:54:54.452  3449  3449 I CargoKey: debug cmd: scan_close
+12-10 13:54:54.454  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] now DETACHED for camera
+12-10 13:54:54.454  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:54.456  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state OPENED
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Closing camera.
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENED --> CLOSING
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state CLOSING
+12-10 13:54:54.622  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onClosed()
+12-10 13:54:54.622  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: CLOSING --> INITIALIZED
+12-10 13:54:54.622  3449  3466 W z.bulaevo.carg: Long monitor contention with owner CameraX-core_camera_0 (3578) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in void android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.onCaptureStarted(android.hardware.camera2.impl.CaptureResultExtras, long) for 160ms
+12-10 13:54:55.505  3449  3449 I CargoKey: debug cmd: series
+12-10 13:54:55.522  3449  3449 I CargoKey: debug cmd: scan_open
+12-10 13:54:55.551  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489 ACTIVE
+12-10 13:54:55.551  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998 ACTIVE
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] now ATTACHED
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state INITIALIZED
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Attempting to force open the camera.
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Opening camera.
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-10 13:54:55.574  1758  1758 I Camera2ClientBase: Camera 0: Opened. Client: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:54:55.618  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489 ACTIVE
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998 ACTIVE
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onOpened()
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENING --> OPENED
+12-10 13:54:55.648  3449  3449 I CargoKey: camera started
+12-10 13:54:55.662  3449  3578 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-10 13:55:01.651  3449  3449 I CargoKey: debug cmd: decode_test
+12-10 13:55:02.918  3449  3449 I CargoKey: selftest decoded: CARGO-SELFTEST-42 format=1
+12-10 13:55:02.923  3449  3449 I CargoKey: delivered: CARGO-SELFTEST-42 +Enter
+12-10 13:55:03.141  3449  3449 I CargoTest: received: CARGO-SELFTEST-42
+12-10 13:55:03.395  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] now DETACHED for camera
+12-10 13:55:03.395  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state OPENED
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Closing camera.
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENED --> CLOSING
+12-10 13:55:03.402  3449  3449 I CargoKey: numpad shown after single scan
+12-10 13:55:03.403  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:55:03.403  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state CLOSING
+12-10 13:55:03.588  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onClosed()
+12-10 13:55:03.588  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: CLOSING --> INITIALIZED
+12-10 13:55:03.596  1758  1758 I Camera2ClientBase: Closed Camera 0. Client was: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:55:05.940  3449  3449 I CargoKey: debug cmd: series
+12-10 13:55:05.958  3449  3449 I CargoKey: debug cmd: set_link
+12-10 13:55:07.213  3449  3449 I CargoKey: debug cmd: link
+12-10 13:55:07.218  3449  3449 I CargoKey: link opened: 1 https://example.com/ via default

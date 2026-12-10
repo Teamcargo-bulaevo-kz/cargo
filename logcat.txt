@@ -1,0 +1,1373 @@
+--------- beginning of main
+12-10 13:54:18.058  3104  3423 W dex2oat : Accessing hidden method Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-10 13:54:18.068  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-10 13:54:18.068  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-10 13:54:18.068  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets; (blacklist, linking, denied)
+12-10 13:54:18.068  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsAnimationController;->getTypes()I (blacklist, linking, denied)
+12-10 13:54:18.070  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-10 13:54:18.070  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder; (blacklist, linking, denied)
+12-10 13:54:18.072  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets; (blacklist, linking, denied)
+12-10 13:54:18.072  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets;->isVisible(I)Z (blacklist, linking, denied)
+12-10 13:54:18.072  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->tappableElement()I (blacklist, linking, denied)
+12-10 13:54:18.073  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I (blacklist, linking, denied)
+12-10 13:54:18.073  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->systemGestures()I (blacklist, linking, denied)
+12-10 13:54:18.073  3104  3104 W dex2oat : Accessing hidden method Landroid/view/WindowInsets$Type;->ime()I (blacklist, linking, denied)
+12-10 13:54:18.074  3104  3423 W dex2oat : Accessing hidden method Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController; (blacklist, linking, denied)
+12-10 13:54:18.074  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->hide(I)V (blacklist, linking, denied)
+12-10 13:54:18.074  3104  3423 W dex2oat : Accessing hidden method Landroid/view/WindowInsetsController;->show(I)V (blacklist, linking, denied)
+12-10 13:54:20.478  3104  3104 I dex2oat : Explicit concurrent copying GC freed 40037(7170KB) AllocSpace objects, 0(0B) LOS objects, 99% free, 424B/1536KB, paused 397us total 6.197ms
+12-10 13:54:20.552  3104  3104 I dex2oat : dex2oat took 5.962s (5.298s cpu) (threads: 2) arena alloc=1000B (1000B) java alloc=16KB (16808B) native alloc=10MB (10778840B) free=773KB (792360B)
+12-10 13:54:20.555  1762  2505 V installd: DexInv: --- END '/data/app/kz.bulaevo.cargo-ZB9wa9FUEtUgiD8YK82IWQ==/base.apk' (success) ---
+--------- beginning of system
+12-10 13:54:20.557  1916  1957 I ActivityManager: Killing 3341:com.android.nfc/1027 (adj 925): change com.android.nfc
+12-10 13:54:20.563  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:20.565  1916  1916 I RoleManagerService: Granting default permissions...
+12-10 13:54:20.574  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:20.575  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:20.575  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:20.590  2311  2311 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 13:54:20.597  1665  1665 I Zygote  : Process 3341 exited due to signal 9 (Killed)
+12-10 13:54:20.613  2085  2132 E BackupHelper: Could not parse delayed permissions
+12-10 13:54:20.613  2085  2132 E BackupHelper: java.io.FileNotFoundException: /data/user_de/0/com.android.permissioncontroller/files/delayed_restore_permissions.xml: open failed: ENOENT (No such file or directory)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:496)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at java.io.FileInputStream.<init>(FileInputStream.java:159)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:600)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at com.android.packageinstaller.permission.service.BackupHelper.restoreDelayedState(BackupHelper.java:338)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at com.android.packageinstaller.permission.service.PermissionControllerServiceImpl.onRestoreDelayedRuntimePermissionsBackup(PermissionControllerServiceImpl.java:358)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at com.android.packageinstaller.permission.service.PermissionControllerServiceImpl.lambda$onRestoreDelayedRuntimePermissionsBackup$3$PermissionControllerServiceImpl(PermissionControllerServiceImpl.java:352)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at com.android.packageinstaller.permission.service.-$$Lambda$PermissionControllerServiceImpl$wHAhob5PsX8wKMTaFp8IJWkb1LE.run(Unknown Source:8)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at android.os.AsyncTask$SerialExecutor$1.run(AsyncTask.java:289)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:20.613  2085  2132 E BackupHelper: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:167)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:252)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:167)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:7255)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:482)
+12-10 13:54:20.613  2085  2132 E BackupHelper: 	... 10 more
+12-10 13:54:20.625  1664  1664 I netd    : trafficSetNetPermForUids(4, [10116]) <0.03ms>
+12-10 13:54:20.632  1762  2505 E         : Couldn't opendir /data/app/vmdl216101551.tmp: No such file or directory
+12-10 13:54:20.632  1762  2505 E installd: Failed to delete /data/app/vmdl216101551.tmp: No such file or directory
+12-10 13:54:20.637  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 1027 pid 3341 in 79ms
+12-10 13:54:20.658  1916  1929 I system_server: ThreadFlipBegin blocked for 12.512ms
+12-10 13:54:20.661  1916  3102 I system_server: IncrementDisableThreadFlip blocked for 14.945ms
+12-10 13:54:20.661  1916  1944 I system_server: IncrementDisableThreadFlip blocked for 5.528ms
+12-10 13:54:20.670  1916  1916 I RoleManagerService: Granting default permissions...
+12-10 13:54:20.640  1916  1916 W Binder:1916_E: type=1400 audit(0.0:18): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-10 13:54:20.640  1916  1916 I chatty  : uid=1000 system_server identical 1 line
+12-10 13:54:20.640  1916  1916 W Binder:1916_E: type=1400 audit(0.0:20): avc: denied { getopt } for scontext=u:r:system_server:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-10 13:54:20.688  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:20.688  1916  2879 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.bulaevo.cargo flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-10 13:54:20.691  1916  1943 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-10 13:54:20.695  1916  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.bulaevo.cargo flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-10 13:54:20.695  1916  1944 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:kz.bulaevo.cargo flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-10 13:54:20.640  1752  1752 W adbd    : type=1400 audit(0.0:21): avc: denied { shutdown } for scontext=u:r:adbd:s0 tcontext=u:r:shell:s0 tclass=unix_stream_socket permissive=0
+12-10 13:54:20.743  1916  1943 W VoiceInteractionManagerService: no available voice recognition services found for user 0
+12-10 13:54:20.778  2311  2311 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 13:54:20.803  2311  2311 D CarrierConfigLoader: mHandler: 9 phoneId: 0
+12-10 13:54:20.837  1916  1916 W Looper  : Slow dispatch took 167ms main h=android.app.ActivityThread$H c=android.app.-$$Lambda$LoadedApk$ReceiverDispatcher$Args$_BumDX2UKsnxLVrE6UJsJZkotuA@bba1898 m=0
+12-10 13:54:20.838  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:20.862  1916  1916 V SettingsProvider: Notifying for 0: content://settings/secure/enabled_input_methods
+12-10 13:54:20.865  1916  1916 V SettingsProvider: Notifying for 0: content://settings/secure/input_methods_subtype_history
+12-10 13:54:20.882  1916  1916 V SettingsProvider: Notifying for 0: content://settings/secure/selected_input_method_subtype
+12-10 13:54:20.883  1916  1916 V SettingsProvider: Notifying for 0: content://settings/secure/default_input_method
+12-10 13:54:20.907  1916  1916 W InputMethodManagerService: Illegal subtype state: old subtype = null, new subtype = android.view.inputmethod.InputMethodSubtype@c50d4037
+12-10 13:54:20.926  1665  1665 D Zygote  : Forked child process 3449
+12-10 13:54:20.930  1916  1945 I ActivityManager: Start proc 3449:kz.bulaevo.cargo/u0a116 for service {kz.bulaevo.cargo/kz.bulaevo.cargo.CargoKeyboard}
+12-10 13:54:20.969  2389  2389 I InputAttributes: InputType.TYPE_NULL is specified
+12-10 13:54:20.975  2389  2424 I LatinIME:LogUtils: Dictionary info: dictionary = UserHistoryDictionary.en_US ; version = 1796910845 ; date = 1796910860
+12-10 13:54:20.977  3449  3449 W z.bulaevo.carg: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 13:54:20.990  2389  2424 I LatinIME:LogUtils: Dictionary info: dictionary = UserHistoryDictionary.en_US ; version = 1796910845 ; date = 1796910860
+12-10 13:54:20.992  2389  2424 I LatinIME:LogUtils: Dictionary info: dictionary = userunigram.en_US ; version = 1796910860 ; date = ?
+12-10 13:54:21.065  2389  2424 I LatinIME:LogUtils: Dictionary info: dictionary = main:en ; version = 54 ; date = 1414726273
+12-10 13:54:21.084  1916  3073 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.bulaevo.cargo/.MainActivity (has extras)} from uid 2000
+12-10 13:54:21.095  1916  1939 E system_server: Invalid ID 0x00000000.
+12-10 13:54:21.114  1916  3102 W InputReader: Device has associated, but no associated display id.
+12-10 13:54:21.119  1916  3102 I chatty  : uid=1000(system) Binder:1916_12 identical 38 lines
+12-10 13:54:21.119  1916  3102 W InputReader: Device has associated, but no associated display id.
+12-10 13:54:21.139  3449  3449 W ActivityThread: handleWindowVisibility: no activity for token android.os.BinderProxy@d8ce4bc
+12-10 13:54:21.157  1731  1809 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:54:21.159  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:21.179  1731  1809 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:54:21.179  3449  3480 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-10 13:54:21.186  3449  3480 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-10 13:54:21.218  3449  3480 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-10 13:54:21.219  3449  3480 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-10 13:54:21.220  3449  3480 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-10 13:54:21.300  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:54:21.300  1916  1939 I chatty  : uid=1000(system) android.anim identical 8 lines
+12-10 13:54:21.300  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:54:21.354  3449  3478 D HostConnection: HostConnection::get() New Host Connection established 0x7e00d43e7f20, tid 3478
+12-10 13:54:21.357  3449  3478 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:21.395  2558  2835 D EGL_emulation: eglMakeCurrent: 0x7e00d415f440: ver 3 0 (tinfo 0x7e011dce2200)
+12-10 13:54:21.402  1916  1936 D AutofillUI: destroySaveUiUiThread(): already destroyed
+12-10 13:54:21.402  1916  2879 D AutofillManagerServiceImpl: Reset component for user 0:
+12-10 13:54:21.407  3449  3478 D EGL_emulation: eglCreateContext: 0x7e00d43e8100: maj 3 min 0 rcv 3
+12-10 13:54:21.408  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:21.423  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:21.424  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:21.424  3449  3478 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:21.425  3449  3478 D HostConnection: createUnique: call
+12-10 13:54:21.425  3449  3478 D HostConnection: HostConnection::get() New Host Connection established 0x7e00d43e8240, tid 3478
+12-10 13:54:21.426  3449  3478 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:21.427  3449  3478 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:21.427  3449  3478 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:54:21.436  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:21.437  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:21.442  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:21.483  1916  1943 I RoleUserState: Wrote roles.xml successfully
+12-10 13:54:21.170  3449  3449 W RenderThread: type=1400 audit(0.0:22): avc: denied { write } for name="property_service" dev="tmpfs" ino=6825 scontext=u:r:untrusted_app:s0:c116,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=kz.bulaevo.cargo
+12-10 13:54:21.935  3449  3449 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-10 13:54:21.974  1916  1943 I ActivityTaskManager: Displayed kz.bulaevo.cargo/.MainActivity: +852ms
+12-10 13:54:22.067  3404  3422 I android.traceu: Waiting for a blocking GC ProfileSaver
+12-10 13:54:22.079  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 12288
+12-10 13:54:22.087  2064  2564 D HostConnection: HostConnection::get() New Host Connection established 0x7e011de60dc0, tid 2564
+12-10 13:54:22.087  2064  2564 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:22.091  2064  2564 D EGL_emulation: eglCreateContext: 0x7e011de60fa0: maj 3 min 0 rcv 3
+12-10 13:54:22.095  2064  2564 D EGL_emulation: eglMakeCurrent: 0x7e011de60fa0: ver 3 0 (tinfo 0x7e011dc6f380)
+12-10 13:54:22.132  2064  2294 D EGL_emulation: eglMakeCurrent: 0x7e011de62a80: ver 3 0 (tinfo 0x7e00d38469e0)
+12-10 13:54:22.139  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3653632
+12-10 13:54:22.157  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:22.157  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3653632
+12-10 13:54:22.225  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3653632
+12-10 13:54:22.321  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:22.357  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4222976
+12-10 13:54:22.373  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:22.426  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4222976
+12-10 13:54:22.458  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:22.479  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:22.502  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 4222976
+12-10 13:54:22.525  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:24.628  1916  2506 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-10 13:54:25.082  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:25.085  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:25.104  1916  2007 I chatty  : uid=1000(system) InputReader identical 2 lines
+12-10 13:54:25.113  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:25.117  1916  2879 I system_server: IncrementDisableThreadFlip blocked for 6.247ms
+12-10 13:54:25.118  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:25.088  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:25.126  1916  1943 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-10 13:54:25.127  1916  2007 I chatty  : uid=1000(system) InputReader identical 2 lines
+12-10 13:54:25.135  1916  2007 I InputReader: Reconfiguring input devices.  changes=0x00000010
+12-10 13:54:25.136  2311  2311 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 13:54:25.141  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:25.188  1916  1916 I chatty  : uid=1000 system_server identical 5 lines
+12-10 13:54:25.202  1916  1916 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.android.dialer: CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:25.220  1916  1943 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-10 13:54:25.311  2311  2311 I chatty  : uid=1001(radio) com.android.phone identical 7 lines
+12-10 13:54:25.325  2311  2311 D CarrierSvcBindHelper: No carrier app for: 0
+12-10 13:54:25.330  1916  1943 E system_server: No package ID 7f found for ID 0x7f080247.
+12-10 13:54:25.330  1916  1943 E system_server: No package ID 7f found for ID 0x7f121165.
+12-10 13:54:25.331  1916  1943 E system_server: No package ID 7f found for ID 0x7f080246.
+12-10 13:54:25.331  1916  1943 E system_server: No package ID 7f found for ID 0x7f1204d9.
+12-10 13:54:25.331  1916  1943 E system_server: No package ID 7f found for ID 0x7f080245.
+12-10 13:54:25.331  1916  1943 E system_server: No package ID 7f found for ID 0x7f120ad2.
+12-10 13:54:25.773  1916  2025 W AlarmManager: Unrecognized alarm listener com.android.server.wifi.WifiConfigStore$2@71aa8d8
+12-10 13:54:25.782  1916  2025 D WifiConfigStore: Writing to stores completed in 9 ms.
+12-10 13:54:25.807  1664  1664 I netd    : trafficSwapActiveStatsMap() <32.52ms>
+12-10 13:54:25.807  1664  1664 I netd    : tetherGetStats() <0.51ms>
+12-10 13:54:25.811  1664  1664 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-10 13:54:29.737  1916  1933 D WificondControl: Scan result ready event
+12-10 13:54:25.337  1916  1943 I chatty  : uid=1000(system) android.bg identical 6 lines
+12-10 13:54:25.338  1916  1943 W VoiceInteractionManagerService: no available voice interaction services found for user 0
+12-10 13:54:30.617  1916  1916 I ActivityManager: Killing 2998:com.android.quicksearchbox/u0a111 (adj 985): empty #17
+12-10 13:54:30.620  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:30.620  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:30.622  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:30.622  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:30.623  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:30.623  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:30.624  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:30.624  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:30.640  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:30.640  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:30.657  1665  1665 I Zygote  : Process 2998 exited due to signal 9 (Killed)
+12-10 13:54:30.659  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10111 pid 2998 in 40ms
+12-10 13:54:31.180  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:31.361  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:31.362  3505  3505 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:31.370  3505  3505 D HostConnection: createUnique: call
+12-10 13:54:31.371  3505  3505 D HostConnection: HostConnection::get() New Host Connection established 0x70d912e205a0, tid 3505
+12-10 13:54:31.373  3505  3505 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:31.373  3505  3505 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:31.373  3505  3505 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6c9000 size 0x2000
+12-10 13:54:31.392  3505  3505 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:54:31.393  3505  3505 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3feda4000 size 0x927000
+12-10 13:54:31.597  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:31.597  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:31.604  3449  3449 I CargoKey: debug cmd: inject
+12-10 13:54:31.620  1726  2040 D AudioFlinger: Client defaulted notificationFrames to 661 for frameCount 1322
+12-10 13:54:31.620  1726  2040 D AF::TrackHandle: OpPlayAudio: track:55 usage:5 not muted
+12-10 13:54:31.621  3449  3449 I AudioTrack: createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 882 -> 1322
+12-10 13:54:31.748  3449  3449 I CargoKey: delivered: TEST0000000001 +Enter
+12-10 13:54:31.753  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:31.753  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:31.755  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:31.755  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:31.772  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:31.808  3449  3518 D AudioTrack: stop(8): called with 2048 frames delivered
+12-10 13:54:31.829  3449  3449 I CargoTest: received: TEST0000000001
+12-10 13:54:31.868  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:31.894  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:32.293  1916  2879 D AlarmManagerService: Kernel timezone updated to 0 minutes west of GMT
+12-10 13:54:32.311  2064  2294 D EGL_emulation: eglMakeCurrent: 0x7e011de62a80: ver 3 0 (tinfo 0x7e00d38469e0)
+12-10 13:54:32.361  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:33.946  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:33.955  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:33.956  3529  3529 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:33.961  3529  3529 D HostConnection: createUnique: call
+12-10 13:54:33.962  3529  3529 D HostConnection: HostConnection::get() New Host Connection established 0x7890f6cbd5a0, tid 3529
+12-10 13:54:33.963  3529  3529 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:33.963  3529  3529 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:33.963  3529  3529 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6c9000 size 0x2000
+12-10 13:54:33.982  3529  3529 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:54:33.982  3529  3529 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3feda4000 size 0x927000
+12-10 13:54:34.140  3449  3449 I CargoKey: debug cmd: lang
+12-10 13:54:34.150  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:34.344  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:34.453  1665  1665 D Zygote  : Forked child process 3536
+12-10 13:54:34.455  3536  3536 W ndroid.keychai: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 13:54:34.459  1916  1945 I ActivityManager: Start proc 3536:com.android.keychain/1000 for service {com.android.keychain/com.android.keychain.KeyChainService}
+12-10 13:54:34.468  3536  3536 I ndroid.keychai: The ClassLoaderContext is a special shared library.
+12-10 13:54:34.478  1916  2879 I ActivityManager: Killing 2902:com.android.calendar/u0a106 (adj 985): empty #17
+12-10 13:54:34.517  1665  1665 I Zygote  : Process 2902 exited due to signal 9 (Killed)
+12-10 13:54:34.523  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10106 pid 2902 in 45ms
+12-10 13:54:34.914  1685  1685 W audio_hw_generic: Not supplying enough data to HAL, expected position 277162 , only wrote 139471
+12-10 13:54:36.192  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:36.200  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:36.200  3559  3559 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:36.206  3559  3559 D HostConnection: createUnique: call
+12-10 13:54:36.207  3559  3559 D HostConnection: HostConnection::get() New Host Connection established 0x77370bd5c5a0, tid 3559
+12-10 13:54:36.209  3559  3559 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:36.210  3559  3559 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:36.210  3559  3559 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6c9000 size 0x2000
+12-10 13:54:36.223  3559  3559 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:54:36.223  3559  3559 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3feda4000 size 0x927000
+12-10 13:54:36.402  3449  3449 I CargoKey: debug cmd: lang
+12-10 13:54:36.413  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.413  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.415  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:36.423  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.423  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.425  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.425  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.427  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.427  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.451  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.451  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.453  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.453  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.454  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.454  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.456  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:36.456  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:36.573  1916  1935 I ActivityManager: Killing 3044:com.android.cellbroadcastreceiver/u0a65 (adj 985): empty #17
+12-10 13:54:36.577  1916  2879 I ActivityManager: Killing 3215:com.android.camera2/u0a114 (adj 985): empty #17
+12-10 13:54:36.607  1665  1665 I Zygote  : Process 3044 exited due to signal 9 (Killed)
+12-10 13:54:36.617  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10065 pid 3044 in 40ms
+12-10 13:54:36.617  1665  1665 I Zygote  : Process 3215 exited due to signal 9 (Killed)
+12-10 13:54:36.657  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10114 pid 3215 in 39ms
+12-10 13:54:36.861  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:37.445  3449  3449 I CargoKey: debug cmd: scan_open
+12-10 13:54:37.472  3449  3576 I DynamiteModule: Considering local module com.google.mlkit.dynamite.barcode:10000 and remote module com.google.mlkit.dynamite.barcode:0
+12-10 13:54:37.472  3449  3576 I DynamiteModule: Selected local version of com.google.mlkit.dynamite.barcode
+12-10 13:54:37.479  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:37.480  3449  3578 I CameraManagerGlobal: Connecting to camera service
+12-10 13:54:37.482  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.482  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.489  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.489  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.497  3449  3575 W GooglePlayServicesUtil: kz.bulaevo.cargo requires the Google Play Store, but it is missing.
+12-10 13:54:37.497  3449  3575 W GoogleApiManager: The service for com.google.android.gms.common.internal.service.zap is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null}
+12-10 13:54:37.498  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.498  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.507  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.507  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.514  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.514  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.517  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.517  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.525  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.525  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.533  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:37.533  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:37.585  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:37.606  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:37.610  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:37.614  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@b096182[id=0]]
+12-10 13:54:37.617  3449  3578 W CameraX : Retry init. Start time 45908 current time 46049
+12-10 13:54:37.617  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:37.617  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:37.617  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:37.617  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:37.626  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:37.630  3449  3572 D TransportRuntime.JobInfoScheduler: Scheduling upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) with jobId=-1286134879 in 30000ms(Backend next call timestamp 0). Attempt 1
+12-10 13:54:37.636  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:37.640  3449  3572 D TransportRuntime.JobInfoScheduler: Scheduling upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) with jobId=-1281154142 in 86400000ms(Backend next call timestamp 0). Attempt 1
+12-10 13:54:37.862  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:38.144  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:38.144  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:38.144  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:38.145  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@c642016[id=0]]
+12-10 13:54:38.145  3449  3578 W CameraX : Retry init. Start time 45908 current time 46578
+12-10 13:54:38.145  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:38.145  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:38.145  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:38.145  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:38.678  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:38.678  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:38.679  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:38.679  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@dcd988f[id=0]]
+12-10 13:54:38.679  3449  3578 W CameraX : Retry init. Start time 45908 current time 47112
+12-10 13:54:38.679  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:38.679  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:38.679  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:38.679  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:39.194  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:39.194  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:39.195  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:39.195  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@b61cdb4[id=0]]
+12-10 13:54:39.195  3449  3578 W CameraX : Retry init. Start time 45908 current time 47628
+12-10 13:54:39.195  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:39.195  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:39.195  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:39.195  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:39.728  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:39.729  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:39.729  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:39.729  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@c27ab95[id=0]]
+12-10 13:54:39.729  3449  3578 W CameraX : Retry init. Start time 45908 current time 48162
+12-10 13:54:39.729  3449  3578 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:97)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:334)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda4.run(D8$$SyntheticClass:0)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1167)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:641)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at java.lang.Thread.run(Thread.java:919)
+12-10 13:54:39.729  3449  3578 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:94)
+12-10 13:54:39.729  3449  3578 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:91)
+12-10 13:54:39.729  3449  3578 W CameraX : 	... 5 more
+12-10 13:54:40.244  3449  3578 D CameraRepository: Added camera: 0
+12-10 13:54:40.244  3449  3578 I Camera2CameraInfo: Device Level: INFO_SUPPORTED_HARDWARE_LEVEL_LIMITED
+12-10 13:54:40.245  3449  3578 D CameraValidator: Verifying camera lens facing on generic_x86_64, lensFacingInteger: null
+12-10 13:54:40.245  3449  3578 E CameraValidator: Camera LensFacing verification failed, existing cameras: [Camera@aee1f02[id=0]]
+12-10 13:54:40.245  3449  3578 E CameraX : The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.
+12-10 13:54:40.253  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.254  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.256  3449  3449 D DynamicRangeResolver: Resolved dynamic range for use case androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6 to no compatible HDR dynamic ranges.
+12-10 13:54:40.256  3449  3449 D DynamicRangeResolver: DynamicRange@8b52957{encoding=UNSPECIFIED, bitDepth=0}
+12-10 13:54:40.256  3449  3449 D DynamicRangeResolver: ->
+12-10 13:54:40.256  3449  3449 D DynamicRangeResolver: DynamicRange@ac2d2d6{encoding=SDR, bitDepth=8}
+12-10 13:54:40.258  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.258  3449  3449 D DeferrableSurface: Surface created[total_surfaces=1, used_surfaces=0](androidx.camera.core.processing.SurfaceEdge$SettableSurface@8f14662}
+12-10 13:54:40.259  3449  3449 D DeferrableSurface: Surface created[total_surfaces=2, used_surfaces=0](androidx.camera.core.SurfaceRequest$2@2a166ae}
+12-10 13:54:40.259  3449  3449 D DeferrableSurface: New surface in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@2a166ae}
+12-10 13:54:40.259  3449  3449 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.SurfaceRequest$2@2a166ae
+12-10 13:54:40.260  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.261  3449  3449 I chatty  : uid=10116(kz.bulaevo.cargo) identical 1 line
+12-10 13:54:40.262  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.262  3449  3449 D DeferrableSurface: Surface created[total_surfaces=3, used_surfaces=1](androidx.camera.core.impl.ImmediateSurface@6efe6b}
+12-10 13:54:40.263  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044 ACTIVE
+12-10 13:54:40.264  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:40.264  3449  3449 D PreviewView: Surface requested by Preview.
+12-10 13:54:40.264  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069 ACTIVE
+12-10 13:54:40.264  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:40.264  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] now ATTACHED
+12-10 13:54:40.265  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.265  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.265  3449  3449 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 0 - 1280, 720), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, getMirroring=false}
+12-10 13:54:40.266  3449  3449 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 0 - 1280, 720), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, getMirroring=false} 1280x720 false
+12-10 13:54:40.266  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state INITIALIZED
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Attempting to force open the camera.
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: tryOpenCamera(Camera@aee1f02[id=0]) [Available Cameras: 1, Already Open: false (Previous state: null)] --> SUCCESS
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         OPENING               
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:40.267  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Opening camera.
+12-10 13:54:40.267  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-10 13:54:40.268  3449  3578 D CameraStateMachine: New public camera state CameraState{type=OPENING, error=null} from OPENING and null
+12-10 13:54:40.268  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=OPENING, error=null}
+12-10 13:54:40.268  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.272  1758  1758 I CameraService: CameraService::connect call (PID -1 "kz.bulaevo.cargo", camera ID 0) for HAL version default and Camera API version 2
+12-10 13:54:40.274  1758  1758 I Camera2ClientBase: Camera 0: Opened. Client: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:54:40.274  1758  1758 I CameraDeviceClient: CameraDeviceClient 0: Opened
+12-10 13:54:40.285  3449  3449 D TextureViewImpl: SurfaceTexture available. Size: 1280x720
+12-10 13:54:40.286  3449  3449 D TextureViewImpl: Surface set on Preview.
+12-10 13:54:40.286  1687  1780 E libc    : Access denied finding property "ro.camera.req.fmq.size"
+12-10 13:54:40.286  1687  1780 E libc    : Access denied finding property "ro.camera.res.fmq.size"
+12-10 13:54:40.286  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:40.297  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044 ACTIVE
+12-10 13:54:40.297  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.270  1687  1687 W HwBinder:1687_1: type=1400 audit(0.0:23): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=6724 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-10 13:54:40.270  1687  1687 W HwBinder:1687_1: type=1400 audit(0.0:24): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=6724 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-10 13:54:40.311  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069 ACTIVE
+12-10 13:54:40.312  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.312  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onOpened()
+12-10 13:54:40.312  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENING --> OPENED
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         OPEN                  
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:40.312  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:54:40.315  3449  3578 D CameraStateMachine: New public camera state CameraState{type=OPEN, error=null} from OPEN and null
+12-10 13:54:40.315  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=OPEN, error=null}
+12-10 13:54:40.315  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.315  3449  3449 I CargoKey: camera started
+12-10 13:54:40.321  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.322  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] for camera: 0
+12-10 13:54:40.322  3449  3578 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionBaseImpl@8340e4b] getSurface...done
+12-10 13:54:40.322  3449  3578 D CaptureSession: Opening capture session.
+12-10 13:54:40.325  3449  3578 D DeferrableSurface: use count+1, useCount=2 androidx.camera.core.SurfaceRequest$2@2a166ae
+12-10 13:54:40.325  3449  3578 D DeferrableSurface: New surface in use[total_surfaces=3, used_surfaces=2](androidx.camera.core.impl.ImmediateSurface@6efe6b}
+12-10 13:54:40.325  3449  3578 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.impl.ImmediateSurface@6efe6b
+12-10 13:54:40.326  1758  1758 W CameraDeviceClient: createSurfaceFromGbp: Camera 0 with consumer usage flag: 256: Forcing asynchronous mode for stream
+12-10 13:54:40.326  1758  1758 W CameraDeviceClient: createSurfaceFromGbp: Camera 0: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+12-10 13:54:40.328  1758  1758 E Camera3-Device: configureStreams: Stream 1: DataSpace override not allowed for format 0x23
+12-10 13:54:40.328  1758  1758 D Camera3-Device: Set real time priority for request queue thread (tid 3592)
+12-10 13:54:40.334  3449  3578 D CaptureSession: Attempting to send capture request onConfigured
+12-10 13:54:40.334  3449  3578 D CaptureSession: Issuing request for session.
+12-10 13:54:40.334  3449  3578 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-10 13:54:40.338  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.allocator@3.0::IAllocator/default in either framework or device manifest.
+12-10 13:54:40.338  3449  3468 W Gralloc3: allocator 3.x is not supported
+12-10 13:54:40.338  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:40.353  3449  3578 D CaptureSession: CameraCaptureSession.onConfigured() mState=OPENED
+12-10 13:54:40.353  3449  3578 D CaptureSession: CameraCaptureSession.onReady() OPENED
+12-10 13:54:40.357  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:40.357  1758  3592 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:40.371  1758  3592 D HostConnection: createUnique: call
+12-10 13:54:40.377  1758  3592 D HostConnection: HostConnection::get() New Host Connection established 0x7260e0a398c0, tid 3592
+12-10 13:54:40.381  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:40.387  1758  3592 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:40.391  1758  3592 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:40.391  1758  3592 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6c9000 size 0x2000
+12-10 13:54:40.391  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:40.391  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:40.408  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:40.476  1687  3590 D HostConnection: createUnique: call
+12-10 13:54:40.476  1687  3590 D HostConnection: HostConnection::get() New Host Connection established 0xe7342050, tid 3590
+12-10 13:54:40.478  1687  3590 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:40.479  1687  3590 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:40.479  1687  3590 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6c7000 size 0x2000
+12-10 13:54:40.480  1687  3590 D eglCodecCommon: allocate: Ask for block of size 0x385000
+12-10 13:54:40.481  1687  3590 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff343000 size 0x386000
+12-10 13:54:40.494  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:40.496  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:40.496  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:40.526  1687  3588 I EmulatedCamera3_QemuSensor: captureRGBA: Dimensions for the current request (1280x720) differ from the previous request (-1x-1). Restarting camera
+12-10 13:54:40.929  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:40.931  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:40.931  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:41.121  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:41.124  3449  3597 D eglCodecCommon: allocate: Ask for block of size 0x152000
+12-10 13:54:41.124  3449  3597 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff1f0000 size 0x153000
+12-10 13:54:41.126  1710  1817 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:41.126  1710  1817 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:41.137  3449  3449 D StreamStateObserver: Update Preview stream state to STREAMING
+12-10 13:54:41.177  3449  3600 I tflite  : Initialized TensorFlow Lite runtime.
+12-10 13:54:41.179  3449  3600 I tflite  : Created TensorFlow Lite XNNPACK delegate for CPU.
+12-10 13:54:41.179  3449  3600 I tflite  : Replacing 43 out of 43 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for the whole graph.
+12-10 13:54:41.180  3449  3600 I tflite  : Replacing 35 out of 47 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 23 partitions for the whole graph.
+12-10 13:54:41.181  3449  3600 I native  : I0000 00:00:1796910881.181229    3600 oned_decoder_client.cc:696] barhopper::deep_learning::OnedDecoderClient is created successfully.
+12-10 13:54:41.227  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:41.228  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:41.228  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:41.334  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:41.348  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:41.358  3449  3462 I z.bulaevo.carg: Background concurrent copying GC freed 51938(4801KB) AllocSpace objects, 11(1320KB) LOS objects, 49% free, 3008KB/6017KB, paused 556us total 185.705ms
+12-10 13:54:41.441  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:41.484  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:41.588  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:41.755  3449  3575 W GooglePlayServicesUtil: kz.bulaevo.cargo requires the Google Play Store, but it is missing.
+12-10 13:54:41.755  3449  3575 W GoogleApiManager: The service for com.google.android.gms.common.internal.service.zap is not available: ConnectionResult{statusCode=SERVICE_INVALID, resolution=null, message=null}
+12-10 13:54:41.765  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:41.768  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:41.773  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:41.794  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:41.858  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:41.858  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:41.956  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.048  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:42.048  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:42.076  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.095  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -490135058 is not increasing. Prev timestamp -490135058
+12-10 13:54:42.095  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -490135058 is not increasing. Prev timestamp -490135058
+12-10 13:54:42.466  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.509  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.840  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -489301326 is not increasing. Prev timestamp -489301326
+12-10 13:54:42.841  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -489301326 is not increasing. Prev timestamp -489301326
+12-10 13:54:42.948  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.966  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:42.988  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -489135049 is not increasing. Prev timestamp -489135049
+12-10 13:54:42.988  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -489135049 is not increasing. Prev timestamp -489135049
+12-10 13:54:43.085  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -489068401 is not increasing. Prev timestamp -489068401
+12-10 13:54:43.085  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -489068401 is not increasing. Prev timestamp -489068401
+12-10 13:54:43.154  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -489001738 is not increasing. Prev timestamp -489001738
+12-10 13:54:43.154  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -489001738 is not increasing. Prev timestamp -489001738
+12-10 13:54:43.272  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -488868407 is not increasing. Prev timestamp -488868407
+12-10 13:54:43.272  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -488868407 is not increasing. Prev timestamp -488868407
+12-10 13:54:43.467  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:43.972  3449  3478 I chatty  : uid=10116(kz.bulaevo.cargo) RenderThread identical 2 lines
+12-10 13:54:44.027  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:44.261  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -487868398 is not increasing. Prev timestamp -487868398
+12-10 13:54:44.262  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -487868398 is not increasing. Prev timestamp -487868398
+12-10 13:54:44.374  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -487800356 is not increasing. Prev timestamp -487800356
+12-10 13:54:44.374  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -487800356 is not increasing. Prev timestamp -487800356
+12-10 13:54:44.481  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:44.527  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:44.544  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -487601731 is not increasing. Prev timestamp -487601731
+12-10 13:54:44.545  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -487601731 is not increasing. Prev timestamp -487601731
+12-10 13:54:44.642  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -487499358 is not increasing. Prev timestamp -487499358
+12-10 13:54:44.659  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -487499358 is not increasing. Prev timestamp -487499358
+12-10 13:54:44.973  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:45.035  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:45.238  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486868400 is not increasing. Prev timestamp -486868400
+12-10 13:54:45.238  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486868400 is not increasing. Prev timestamp -486868400
+12-10 13:54:45.399  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:45.409  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:45.420  3607  3607 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:45.477  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:45.495  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486701750 is not increasing. Prev timestamp -486701750
+12-10 13:54:45.495  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486701750 is not increasing. Prev timestamp -486701750
+12-10 13:54:45.520  3607  3607 D HostConnection: createUnique: call
+12-10 13:54:45.521  3607  3607 D HostConnection: HostConnection::get() New Host Connection established 0x71cbcab655a0, tid 3607
+12-10 13:54:45.532  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:45.551  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486568421 is not increasing. Prev timestamp -486568421
+12-10 13:54:45.551  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486568421 is not increasing. Prev timestamp -486568421
+12-10 13:54:45.552  3607  3607 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:45.552  3607  3607 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:45.552  3607  3607 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:54:45.646  3607  3607 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:54:45.646  3607  3607 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
+12-10 13:54:45.688  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486435092 is not increasing. Prev timestamp -486435092
+12-10 13:54:45.688  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486435092 is not increasing. Prev timestamp -486435092
+12-10 13:54:45.776  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486361521 is not increasing. Prev timestamp -486361521
+12-10 13:54:45.776  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486361521 is not increasing. Prev timestamp -486361521
+12-10 13:54:45.829  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -486361521 is not increasing. Prev timestamp -486361521
+12-10 13:54:45.830  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -486361521 is not increasing. Prev timestamp -486361521
+12-10 13:54:46.009  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:46.036  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:46.207  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -485934349 is not increasing. Prev timestamp -485934349
+12-10 13:54:46.207  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -485934349 is not increasing. Prev timestamp -485934349
+12-10 13:54:46.327  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -485835100 is not increasing. Prev timestamp -485835100
+12-10 13:54:46.328  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -485835100 is not increasing. Prev timestamp -485835100
+12-10 13:54:46.524  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:46.575  3449  3478 I chatty  : uid=10116(kz.bulaevo.cargo) RenderThread identical 1 line
+12-10 13:54:47.060  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:47.097  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -485135078 is not increasing. Prev timestamp -485135078
+12-10 13:54:47.097  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -485135078 is not increasing. Prev timestamp -485135078
+12-10 13:54:47.116  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:47.559  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -484599338 is not increasing. Prev timestamp -484599338
+12-10 13:54:47.562  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -484599338 is not increasing. Prev timestamp -484599338
+12-10 13:54:47.583  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:47.641  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:47.865  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -484233302 is not increasing. Prev timestamp -484233302
+12-10 13:54:47.865  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -484233302 is not increasing. Prev timestamp -484233302
+12-10 13:54:47.973  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -484201784 is not increasing. Prev timestamp -484201784
+12-10 13:54:47.973  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -484201784 is not increasing. Prev timestamp -484201784
+12-10 13:54:48.010  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -484101786 is not increasing. Prev timestamp -484101786
+12-10 13:54:48.022  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -484101786 is not increasing. Prev timestamp -484101786
+12-10 13:54:48.060  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.089  3449  3449 I CargoKey: debug cmd: decode_test
+12-10 13:54:48.098  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:48.099  1916  3602 I ActivityManager: Killing 3239:com.android.contacts/u0a95 (adj 985): empty #17
+12-10 13:54:48.103  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:48.103  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:48.130  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:48.138  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -484001787 is not increasing. Prev timestamp -484001787
+12-10 13:54:48.138  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -484001787 is not increasing. Prev timestamp -484001787
+12-10 13:54:48.143  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.158  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:48.158  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:48.194  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:48.194  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:48.197  1665  1665 I Zygote  : Process 3239 exited due to signal 9 (Killed)
+12-10 13:54:48.234  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10095 pid 3239 in 135ms
+12-10 13:54:48.235  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:48.235  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:48.240  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:48.275  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:48.582  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.628  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -483501779 is not increasing. Prev timestamp -483501779
+12-10 13:54:48.629  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -483501779 is not increasing. Prev timestamp -483501779
+12-10 13:54:48.632  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.807  3449  3449 I CargoKey: selftest decoded: CARGO-SELFTEST-42 format=1
+12-10 13:54:48.810  3449  3449 I CargoKey: delivered: CARGO-SELFTEST-42 +Enter
+12-10 13:54:48.812  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 139622 , only wrote 139471
+12-10 13:54:48.836  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.858  1726  1860 D AF::Track: interceptBuffer: took 366us to intercept 0 tracks
+12-10 13:54:48.871  3449  3518 D AudioTrack: stop(8): called with 2048 frames delivered
+12-10 13:54:48.907  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:48.942  3449  3449 I CargoTest: received: CARGO-SELFTEST-42
+12-10 13:54:48.988  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -483201784 is not increasing. Prev timestamp -483201784
+12-10 13:54:48.988  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -483201784 is not increasing. Prev timestamp -483201784
+12-10 13:54:48.988  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:49.025  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:49.157  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -483029363 is not increasing. Prev timestamp -483029363
+12-10 13:54:49.161  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -483029363 is not increasing. Prev timestamp -483029363
+12-10 13:54:49.497  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -482633360 is not increasing. Prev timestamp -482633360
+12-10 13:54:49.500  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -482633360 is not increasing. Prev timestamp -482633360
+12-10 13:54:49.532  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:49.584  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:49.611  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 174713 , only wrote 174504
+12-10 13:54:49.612  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 174525 , only wrote 174504
+12-10 13:54:49.631  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 175379 , only wrote 175165
+12-10 13:54:49.798  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 182498 , only wrote 182436
+12-10 13:54:49.831  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:49.871  1916  2707 D WificondControl: Scan result ready event
+12-10 13:54:49.888  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 186409 , only wrote 186402
+12-10 13:54:50.011  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:50.013  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:50.037  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:50.290  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -481835135 is not increasing. Prev timestamp -481835135
+12-10 13:54:50.290  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -481835135 is not increasing. Prev timestamp -481835135
+12-10 13:54:50.505  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -481668473 is not increasing. Prev timestamp -481668473
+12-10 13:54:50.506  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 213648 , only wrote 212842
+12-10 13:54:50.507  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -481668473 is not increasing. Prev timestamp -481668473
+12-10 13:54:50.511  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:50.537  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:50.567  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:50.639  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:50.838  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 227519 , only wrote 227384
+12-10 13:54:50.839  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 227406 , only wrote 227384
+12-10 13:54:50.886  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:50.994  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.035  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:51.063  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:51.176  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.231  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 244675 , only wrote 244570
+12-10 13:54:51.360  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -480801809 is not increasing. Prev timestamp -480801809
+12-10 13:54:51.360  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -480801809 is not increasing. Prev timestamp -480801809
+12-10 13:54:51.500  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -480635145 is not increasing. Prev timestamp -480635145
+12-10 13:54:51.501  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -480635145 is not increasing. Prev timestamp -480635145
+12-10 13:54:51.528  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.543  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:51.565  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:51.606  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 261107 , only wrote 261095
+12-10 13:54:51.606  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 261114 , only wrote 261095
+12-10 13:54:51.757  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 267721 , only wrote 267705
+12-10 13:54:51.771  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.783  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:54:51.802  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.816  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:54:51.823  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:54:51.825  3626  3626 W Gralloc3: mapper 3.x is not supported
+12-10 13:54:51.846  3626  3626 D HostConnection: createUnique: call
+12-10 13:54:51.848  3626  3626 D HostConnection: HostConnection::get() New Host Connection established 0x7cbbd4a875a0, tid 3626
+12-10 13:54:51.866  3626  3626 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:54:51.870  3626  3626 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:54:51.870  3626  3626 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:54:51.965  3626  3626 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:54:51.982  1685  1685 W audio_hw_generic: Not supplying enough data to HAL, expected position 286810 , only wrote 277620
+12-10 13:54:51.997  3626  3626 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
+12-10 13:54:52.050  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:52.092  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -480068487 is not increasing. Prev timestamp -480068487
+12-10 13:54:52.092  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -480068487 is not increasing. Prev timestamp -480068487
+12-10 13:54:52.110  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:52.555  3449  3478 I chatty  : uid=10116(kz.bulaevo.cargo) RenderThread identical 1 line
+12-10 13:54:52.608  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:52.811  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -479368490 is not increasing. Prev timestamp -479368490
+12-10 13:54:52.824  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -479368490 is not increasing. Prev timestamp -479368490
+12-10 13:54:53.052  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:53.105  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:53.131  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -479001367 is not increasing. Prev timestamp -479001367
+12-10 13:54:53.131  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -479001367 is not increasing. Prev timestamp -479001367
+12-10 13:54:53.173  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -479001367 is not increasing. Prev timestamp -479001367
+12-10 13:54:53.174  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -479001367 is not increasing. Prev timestamp -479001367
+12-10 13:54:53.239  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478901833 is not increasing. Prev timestamp -478901833
+12-10 13:54:53.239  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478901833 is not increasing. Prev timestamp -478901833
+12-10 13:54:53.330  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478797362 is not increasing. Prev timestamp -478797362
+12-10 13:54:53.330  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478797362 is not increasing. Prev timestamp -478797362
+12-10 13:54:53.417  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478701831 is not increasing. Prev timestamp -478701831
+12-10 13:54:53.417  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478701831 is not increasing. Prev timestamp -478701831
+12-10 13:54:53.563  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:53.591  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478533716 is not increasing. Prev timestamp -478533716
+12-10 13:54:53.591  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478533716 is not increasing. Prev timestamp -478533716
+12-10 13:54:53.607  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:53.745  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478401841 is not increasing. Prev timestamp -478401841
+12-10 13:54:53.762  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478401841 is not increasing. Prev timestamp -478401841
+12-10 13:54:53.941  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478167325 is not increasing. Prev timestamp -478167325
+12-10 13:54:53.941  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478167325 is not increasing. Prev timestamp -478167325
+12-10 13:54:54.052  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:54.066  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -478068504 is not increasing. Prev timestamp -478068504
+12-10 13:54:54.066  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -478068504 is not increasing. Prev timestamp -478068504
+12-10 13:54:54.114  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:54.452  3449  3449 I CargoKey: debug cmd: scan_close
+12-10 13:54:54.453  3449  3449 D DeferrableSurface: surface closed,  useCount=2 closed=true androidx.camera.core.SurfaceRequest$2@2a166ae
+12-10 13:54:54.453  3449  3449 D DeferrableSurface: surface closed,  useCount=0 closed=true androidx.camera.core.processing.SurfaceEdge$SettableSurface@8f14662
+12-10 13:54:54.454  3449  3449 D DeferrableSurface: Surface terminated[total_surfaces=2, used_surfaces=2](androidx.camera.core.processing.SurfaceEdge$SettableSurface@8f14662}
+12-10 13:54:54.454  3449  3449 D DeferrableSurface: use count-1,  useCount=1 closed=true androidx.camera.core.SurfaceRequest$2@2a166ae
+12-10 13:54:54.454  3449  3449 D DeferrableSurface: surface closed,  useCount=1 closed=true androidx.camera.core.impl.ImmediateSurface@6efe6b
+12-10 13:54:54.454  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-b3053db0-8457-43cb-8df7-fd51960cdaf6203568044, androidx.camera.core.ImageAnalysis-a29f1033-ec8c-4f95-b4e7-f13a35069c35156670069] now DETACHED for camera
+12-10 13:54:54.454  3449  3578 D UseCaseAttachState: All use case: [] for camera: 0
+12-10 13:54:54.454  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:54.456  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state OPENED
+12-10 13:54:54.456  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:54.457  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Closing camera.
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENED --> CLOSING
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         CLOSING               
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:54.457  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:54:54.457  3449  3578 D CameraStateMachine: New public camera state CameraState{type=CLOSING, error=null} from CLOSING and null
+12-10 13:54:54.457  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=CLOSING, error=null}
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:54.457  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state CLOSING
+12-10 13:54:54.458  3449  3578 D CaptureSession: onSessionFinished()
+12-10 13:54:54.460  1687  3609 W EmulatedCamera_QemuCamera3: flush: Not implemented; ignored
+12-10 13:54:54.472  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.472  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.507  3449  3449 D StreamStateObserver: Update Preview stream state to IDLE
+12-10 13:54:54.545  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.545  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.554  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.554  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.556  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.556  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.558  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -477632326 is not increasing. Prev timestamp -477632326
+12-10 13:54:54.558  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -477632326 is not increasing. Prev timestamp -477632326
+12-10 13:54:54.565  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.565  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.567  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:54.567  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:54.573  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:54.573  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -477535168 is not increasing. Prev timestamp -477535168
+12-10 13:54:54.573  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -477535168 is not increasing. Prev timestamp -477535168
+12-10 13:54:54.573  1758  1758 I Camera3-Device: disconnectImpl: E
+12-10 13:54:54.574  1758  1758 I CameraLatencyHistogram: ProcessCaptureRequest latency histogram (275) samples:
+12-10 13:54:54.574  1758  1758 I CameraLatencyHistogram:        40     80    120    160    200    240    280    320    360    inf (max ms)
+12-10 13:54:54.574  1758  1758 I CameraLatencyHistogram:      71.64   26.18   1.45   0.36   0.00   0.00   0.00   0.00   0.00   0.36 (%)
+12-10 13:54:54.619  1758  1758 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (275) samples:
+12-10 13:54:54.619  1758  1758 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-10 13:54:54.619  1758  1758 I CameraLatencyHistogram:      93.09   1.82   3.64   0.00   0.00   0.36   0.36   0.00   0.00   0.73 (%)
+12-10 13:54:54.620  1758  1758 I CameraLatencyHistogram: Stream 1 dequeueBuffer latency histogram (275) samples:
+12-10 13:54:54.620  1758  1758 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-10 13:54:54.620  1758  1758 I CameraLatencyHistogram:      94.55   1.82   1.82   0.36   0.73   0.36   0.00   0.00   0.00   0.36 (%)
+12-10 13:54:54.620  1758  1758 I Camera3-Device: disconnectImpl: X
+12-10 13:54:54.621  1758  1758 I CameraService: disconnect: Disconnected client for camera 0 for PID 3449
+12-10 13:54:54.621  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: use count-1,  useCount=0 closed=true androidx.camera.core.SurfaceRequest$2@2a166ae
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: Surface no longer in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@2a166ae}
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: Surface terminated[total_surfaces=1, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@2a166ae}
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: use count-1,  useCount=0 closed=true androidx.camera.core.impl.ImmediateSurface@6efe6b
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: Surface no longer in use[total_surfaces=1, used_surfaces=0](androidx.camera.core.impl.ImmediateSurface@6efe6b}
+12-10 13:54:54.622  3449  3449 D TextureViewImpl: Safe to release surface.
+12-10 13:54:54.622  3449  3578 D DeferrableSurface: Surface terminated[total_surfaces=0, used_surfaces=0](androidx.camera.core.impl.ImmediateSurface@6efe6b}
+12-10 13:54:54.622  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onClosed()
+12-10 13:54:54.622  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: CLOSING --> INITIALIZED
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         CLOSED                
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:54.622  3449  3578 D CameraStateRegistry: Open count: 0 (Max allowed: 1)
+12-10 13:54:54.622  3449  3578 D CameraStateMachine: New public camera state CameraState{type=CLOSED, error=null} from CLOSED and null
+12-10 13:54:54.622  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=CLOSED, error=null}
+12-10 13:54:54.622  3449  3466 W z.bulaevo.carg: Long monitor contention with owner CameraX-core_camera_0 (3578) at boolean android.os.BinderProxy.transactNative(int, android.os.Parcel, android.os.Parcel, int)(BinderProxy.java:-2) waiters=0 in void android.hardware.camera2.impl.CameraDeviceImpl$CameraDeviceCallbacks.onCaptureStarted(android.hardware.camera2.impl.CaptureResultExtras, long) for 160ms
+12-10 13:54:54.713  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:54.717  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:55.206  1916  1916 W Telecom : Logging: Stale Sessions Cleaned:
+12-10 13:54:55.206  1916  1916 W Telecom : CM.CCCR@AEI
+12-10 13:54:55.206  1916  1916 W Telecom : 	CM.CCCR->CM.UECNT@AEI
+12-10 13:54:55.206  1916  1916 W Telecom : 		CM.CCCR->CM.UECNT@AEI
+12-10 13:54:55.206  1916  1916 W Telecom : 			CM.CCCR->CM.UECNT->CM.CCCR->CM.UECNT@AEI
+12-10 13:54:55.505  3449  3449 I CargoKey: debug cmd: series
+12-10 13:54:55.506  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:54:55.506  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:54:55.522  3449  3449 I CargoKey: debug cmd: scan_open
+12-10 13:54:55.523  3449  3600 I DynamiteModule: Considering local module com.google.mlkit.dynamite.barcode:10000 and remote module com.google.mlkit.dynamite.barcode:0
+12-10 13:54:55.523  3449  3600 I DynamiteModule: Selected local version of com.google.mlkit.dynamite.barcode
+12-10 13:54:55.527  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:55.527  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-10 13:54:55.531  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:54:55.540  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.540  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.546  3449  3449 D DynamicRangeResolver: Resolved dynamic range for use case androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d to no compatible HDR dynamic ranges.
+12-10 13:54:55.546  3449  3449 D DynamicRangeResolver: DynamicRange@8b52957{encoding=UNSPECIFIED, bitDepth=0}
+12-10 13:54:55.546  3449  3449 D DynamicRangeResolver: ->
+12-10 13:54:55.546  3449  3449 D DynamicRangeResolver: DynamicRange@ac2d2d6{encoding=SDR, bitDepth=8}
+12-10 13:54:55.547  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.548  3449  3449 D DeferrableSurface: Surface created[total_surfaces=1, used_surfaces=0](androidx.camera.core.processing.SurfaceEdge$SettableSurface@a2c77d}
+12-10 13:54:55.548  3449  3449 D DeferrableSurface: Surface created[total_surfaces=2, used_surfaces=0](androidx.camera.core.SurfaceRequest$2@5195e79}
+12-10 13:54:55.548  3449  3449 D DeferrableSurface: New surface in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@5195e79}
+12-10 13:54:55.548  3449  3449 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.SurfaceRequest$2@5195e79
+12-10 13:54:55.549  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.550  3449  3449 I chatty  : uid=10116(kz.bulaevo.cargo) identical 1 line
+12-10 13:54:55.550  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.550  3449  3449 D DeferrableSurface: Surface created[total_surfaces=3, used_surfaces=1](androidx.camera.core.impl.ImmediateSurface@46121ca}
+12-10 13:54:55.551  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489 ACTIVE
+12-10 13:54:55.551  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:55.551  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998 ACTIVE
+12-10 13:54:55.551  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] now ATTACHED
+12-10 13:54:55.552  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.552  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state INITIALIZED
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Attempting to force open the camera.
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: tryOpenCamera(Camera@aee1f02[id=0]) [Available Cameras: 1, Already Open: false (Previous state: CLOSED)] --> SUCCESS
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         OPENING               
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:55.552  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Opening camera.
+12-10 13:54:55.552  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: INITIALIZED --> OPENING
+12-10 13:54:55.552  3449  3578 D CameraStateMachine: New public camera state CameraState{type=OPENING, error=null} from OPENING and null
+12-10 13:54:55.552  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=OPENING, error=null}
+12-10 13:54:55.553  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.554  3449  3449 D PreviewView: Surface requested by Preview.
+12-10 13:54:55.571  1758  1758 I CameraService: CameraService::connect call (PID -1 "kz.bulaevo.cargo", camera ID 0) for HAL version default and Camera API version 2
+12-10 13:54:55.573  3449  3449 D TextureViewImpl: SurfaceTexture about to be destroyed
+12-10 13:54:55.574  1758  1758 I Camera2ClientBase: Camera 0: Opened. Client: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:54:55.574  1758  1758 I CameraDeviceClient: CameraDeviceClient 0: Opened
+12-10 13:54:55.598  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:55.614  1687  3609 E libc    : Access denied finding property "ro.camera.req.fmq.size"
+12-10 13:54:55.614  1687  3609 E libc    : Access denied finding property "ro.camera.res.fmq.size"
+12-10 13:54:55.618  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489 ACTIVE
+12-10 13:54:55.618  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use case androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998 ACTIVE
+12-10 13:54:55.619  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onOpened()
+12-10 13:54:55.619  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENING --> OPENED
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         OPEN                  
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:54:55.619  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:54:55.619  3449  3578 D CameraStateMachine: New public camera state CameraState{type=OPEN, error=null} from OPEN and null
+12-10 13:54:55.619  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=OPEN, error=null}
+12-10 13:54:55.619  3449  3578 D UseCaseAttachState: All use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.620  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.637  3449  3449 D TextureViewImpl: SurfaceTexture available. Size: 1280x720
+12-10 13:54:55.637  3449  3449 D TextureViewImpl: Surface set on Preview.
+12-10 13:54:55.638  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:55.640  3449  3449 D PreviewView: Preview transformation info updated. TransformationInfo{getCropRect=Rect(0, 0 - 1280, 720), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, getMirroring=false}
+12-10 13:54:55.640  3449  3449 D PreviewTransform: Transformation info set: TransformationInfo{getCropRect=Rect(0, 0 - 1280, 720), getRotationDegrees=90, getTargetRotation=-1, hasCameraTransform=true, getSensorToBufferTransform=Matrix{[1.0, 0.0, 0.0][0.0, 1.0, 0.0][0.0, 0.0, 1.0]}, getMirroring=false} 1280x720 false
+12-10 13:54:55.647  3449  3449 D CameraOrientationUtil: getRelativeImageRotation: destRotationDegrees=0, sourceRotationDegrees=90, isOppositeFacing=true, result=90
+12-10 13:54:55.648  3449  3449 I CargoKey: camera started
+12-10 13:54:55.656  3449  3578 D SyncCaptureSessionBase: [androidx.camera.camera2.internal.SynchronizedCaptureSessionBaseImpl@7b34b46] getSurface...done
+12-10 13:54:55.657  3449  3578 D UseCaseAttachState: Active and attached use case: [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] for camera: 0
+12-10 13:54:55.657  3449  3578 D CaptureSession: Opening capture session.
+12-10 13:54:55.658  3449  3578 D DeferrableSurface: use count+1, useCount=2 androidx.camera.core.SurfaceRequest$2@5195e79
+12-10 13:54:55.658  3449  3578 D DeferrableSurface: New surface in use[total_surfaces=3, used_surfaces=2](androidx.camera.core.impl.ImmediateSurface@46121ca}
+12-10 13:54:55.658  3449  3578 D DeferrableSurface: use count+1, useCount=1 androidx.camera.core.impl.ImmediateSurface@46121ca
+12-10 13:54:55.658  1758  1758 W CameraDeviceClient: createSurfaceFromGbp: Camera 0 with consumer usage flag: 256: Forcing asynchronous mode for stream
+12-10 13:54:55.659  1758  1758 W CameraDeviceClient: createSurfaceFromGbp: Camera 0: Overriding format 0x1 to IMPLEMENTATION_DEFINED
+12-10 13:54:55.600  1687  1687 W HwBinder:1687_3: type=1400 audit(0.0:25): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=6724 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-10 13:54:55.600  1687  1687 W HwBinder:1687_3: type=1400 audit(0.0:26): avc: denied { read } for name="u:object_r:default_prop:s0" dev="tmpfs" ino=6724 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:default_prop:s0 tclass=file permissive=0
+12-10 13:54:55.661  1758  1758 E Camera3-Device: configureStreams: Stream 1: DataSpace override not allowed for format 0x23
+12-10 13:54:55.661  1758  1758 D Camera3-Device: Set real time priority for request queue thread (tid 3648)
+12-10 13:54:55.661  3449  3578 D CaptureSession: Attempting to send capture request onConfigured
+12-10 13:54:55.662  3449  3578 D CaptureSession: Issuing request for session.
+12-10 13:54:55.662  3449  3578 D Camera2CaptureRequestBuilder: createCaptureRequest
+12-10 13:54:55.664  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:55.664  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:55.664  3449  3578 D CaptureSession: CameraCaptureSession.onConfigured() mState=OPENED
+12-10 13:54:55.666  3449  3578 D CaptureSession: CameraCaptureSession.onReady() OPENED
+12-10 13:54:55.672  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:55.695  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:55.695  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:55.712  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:55.728  1687  3644 I EmulatedCamera3_QemuSensor: captureYU12: Dimensions for the current request (1280x720) differ from the previous request (-1x-1). Restarting camera
+12-10 13:54:55.745  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:55.745  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:55.751  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:55.861  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:55.861  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:55.863  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:55.872  3449  3576 I tflite  : Replacing 43 out of 43 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 1 partitions for the whole graph.
+12-10 13:54:55.873  3449  3576 I tflite  : Replacing 35 out of 47 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 23 partitions for the whole graph.
+12-10 13:54:55.877  3449  3449 D StreamStateObserver: Update Preview stream state to STREAMING
+12-10 13:54:55.877  3449  3576 I native  : I0000 00:00:1796910895.877046    3576 oned_decoder_client.cc:696] barhopper::deep_learning::OnedDecoderClient is created successfully.
+12-10 13:54:55.928  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:55.928  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:55.929  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 3690496
+12-10 13:54:56.033  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:54:56.034  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:54:56.254  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:56.274  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:56.423  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475716954 is not increasing. Prev timestamp -475716954
+12-10 13:54:56.423  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475716954 is not increasing. Prev timestamp -475716954
+12-10 13:54:56.534  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475615792 is not increasing. Prev timestamp -475615792
+12-10 13:54:56.534  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475615792 is not increasing. Prev timestamp -475615792
+12-10 13:54:56.571  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475615792 is not increasing. Prev timestamp -475615792
+12-10 13:54:56.571  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475615792 is not increasing. Prev timestamp -475615792
+12-10 13:54:56.653  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475515903 is not increasing. Prev timestamp -475515903
+12-10 13:54:56.653  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475515903 is not increasing. Prev timestamp -475515903
+12-10 13:54:56.713  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475450282 is not increasing. Prev timestamp -475450282
+12-10 13:54:56.715  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475450282 is not increasing. Prev timestamp -475450282
+12-10 13:54:56.744  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:56.765  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:56.855  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475316956 is not increasing. Prev timestamp -475316956
+12-10 13:54:56.857  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475316956 is not increasing. Prev timestamp -475316956
+12-10 13:54:57.070  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -475050289 is not increasing. Prev timestamp -475050289
+12-10 13:54:57.070  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -475050289 is not increasing. Prev timestamp -475050289
+12-10 13:54:57.209  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -474948360 is not increasing. Prev timestamp -474948360
+12-10 13:54:57.209  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -474948360 is not increasing. Prev timestamp -474948360
+12-10 13:54:57.275  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -474883616 is not increasing. Prev timestamp -474883616
+12-10 13:54:57.276  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -474883616 is not increasing. Prev timestamp -474883616
+12-10 13:54:57.276  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:57.318  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:57.359  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -474816958 is not increasing. Prev timestamp -474816958
+12-10 13:54:57.359  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -474816958 is not increasing. Prev timestamp -474816958
+12-10 13:54:57.647  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -474482233 is not increasing. Prev timestamp -474482233
+12-10 13:54:57.648  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -474482233 is not increasing. Prev timestamp -474482233
+12-10 13:54:57.780  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:58.763  3449  3478 I chatty  : uid=10116(kz.bulaevo.cargo) RenderThread identical 4 lines
+12-10 13:54:58.800  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:58.885  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -473283643 is not increasing. Prev timestamp -473283643
+12-10 13:54:58.885  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -473283643 is not increasing. Prev timestamp -473283643
+12-10 13:54:59.010  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -473150311 is not increasing. Prev timestamp -473150311
+12-10 13:54:59.013  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -473150311 is not increasing. Prev timestamp -473150311
+12-10 13:54:59.070  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -473083634 is not increasing. Prev timestamp -473083634
+12-10 13:54:59.075  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -473083634 is not increasing. Prev timestamp -473083634
+12-10 13:54:59.146  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -473016980 is not increasing. Prev timestamp -473016980
+12-10 13:54:59.147  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -473016980 is not increasing. Prev timestamp -473016980
+12-10 13:54:59.247  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -472883638 is not increasing. Prev timestamp -472883638
+12-10 13:54:59.250  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -472883638 is not increasing. Prev timestamp -472883638
+12-10 13:54:59.285  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:59.286  1797  1797 E wifi_forwarder: RemoteConnection failed to initialize: RemoteConnection failed to open pipe
+12-10 13:54:59.300  1781  1781 E netmgr  : Failed to open QEMU pipe 'qemud:network': Invalid argument
+12-10 13:54:59.328  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:59.426  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -472716926 is not increasing. Prev timestamp -472716926
+12-10 13:54:59.426  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -472716926 is not increasing. Prev timestamp -472716926
+12-10 13:54:59.785  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -472383640 is not increasing. Prev timestamp -472383640
+12-10 13:54:59.786  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -472383640 is not increasing. Prev timestamp -472383640
+12-10 13:54:59.791  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:59.859  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:54:59.878  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -472311363 is not increasing. Prev timestamp -472311363
+12-10 13:54:59.878  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -472311363 is not increasing. Prev timestamp -472311363
+12-10 13:55:00.053  2064  2064 D KeyguardClockSwitch: Updating clock: 155
+12-10 13:55:00.195  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471981365 is not increasing. Prev timestamp -471981365
+12-10 13:55:00.195  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471981365 is not increasing. Prev timestamp -471981365
+12-10 13:55:00.332  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:00.342  1710  1733 W gralloc_ranchu: gralloc_alloc: Requested YCbCr_420_888, taking experimental path. usage=20003
+12-10 13:55:00.342  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 1384448
+12-10 13:55:00.351  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:00.561  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471650323 is not increasing. Prev timestamp -471650323
+12-10 13:55:00.562  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471650323 is not increasing. Prev timestamp -471650323
+12-10 13:55:00.818  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471316990 is not increasing. Prev timestamp -471316990
+12-10 13:55:00.818  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471316990 is not increasing. Prev timestamp -471316990
+12-10 13:55:00.836  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:00.878  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:00.916  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471283661 is not increasing. Prev timestamp -471283661
+12-10 13:55:00.916  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471283661 is not increasing. Prev timestamp -471283661
+12-10 13:55:00.971  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471150324 is not increasing. Prev timestamp -471150324
+12-10 13:55:00.972  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471150324 is not increasing. Prev timestamp -471150324
+12-10 13:55:01.063  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471117000 is not increasing. Prev timestamp -471117000
+12-10 13:55:01.063  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471117000 is not increasing. Prev timestamp -471117000
+12-10 13:55:01.097  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -471050328 is not increasing. Prev timestamp -471050328
+12-10 13:55:01.097  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -471050328 is not increasing. Prev timestamp -471050328
+12-10 13:55:01.224  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470949358 is not increasing. Prev timestamp -470949358
+12-10 13:55:01.224  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470949358 is not increasing. Prev timestamp -470949358
+12-10 13:55:01.311  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.314  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.340  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:01.357  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.357  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.413  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.414  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470816990 is not increasing. Prev timestamp -470816990
+12-10 13:55:01.427  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:01.651  3449  3449 I CargoKey: debug cmd: decode_test
+12-10 13:55:01.656  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.656  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.661  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.661  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.693  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=DEFAULT, name=FIREBASE_ML_SDK for destination cct
+12-10 13:55:01.721  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.721  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.722  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, DEFAULT, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:55:01.819  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.820  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.841  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:01.860  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:01.886  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470249336 is not increasing. Prev timestamp -470249336
+12-10 13:55:01.887  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470249336 is not increasing. Prev timestamp -470249336
+12-10 13:55:01.898  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.898  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.900  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.900  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.901  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.901  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:01.903  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:01.903  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:02.043  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -470083671 is not increasing. Prev timestamp -470083671
+12-10 13:55:02.043  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -470083671 is not increasing. Prev timestamp -470083671
+12-10 13:55:02.248  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -469916577 is not increasing. Prev timestamp -469916577
+12-10 13:55:02.248  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -469916577 is not increasing. Prev timestamp -469916577
+12-10 13:55:02.327  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:02.335  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:02.384  1758  1847 E Camera3-Stream: returnBuffer: Stream 1: timestamp -469783671 is not increasing. Prev timestamp -469783671
+12-10 13:55:02.384  1758  1847 E Camera3-Stream: returnBuffer: Stream 0: timestamp -469783671 is not increasing. Prev timestamp -469783671
+12-10 13:55:02.841  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:02.910  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:02.918  3449  3449 I CargoKey: selftest decoded: CARGO-SELFTEST-42 format=1
+12-10 13:55:02.923  3449  3449 I CargoKey: delivered: CARGO-SELFTEST-42 +Enter
+12-10 13:55:02.926  1685  3520 W audio_hw_generic: Not supplying enough data to HAL, expected position 277798 , only wrote 277620
+12-10 13:55:02.952  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:02.972  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:55:02.972  3449  3518 D AudioTrack: stop(8): called with 2048 frames delivered
+12-10 13:55:02.977  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:03.034  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -469117017 is not increasing. Prev timestamp -469117017
+12-10 13:55:03.036  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -469117017 is not increasing. Prev timestamp -469117017
+12-10 13:55:03.141  3449  3449 I CargoTest: received: CARGO-SELFTEST-42
+12-10 13:55:03.165  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:03.200  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:03.202  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -468949321 is not increasing. Prev timestamp -468949321
+12-10 13:55:03.202  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -468949321 is not increasing. Prev timestamp -468949321
+12-10 13:55:03.284  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -468883689 is not increasing. Prev timestamp -468883689
+12-10 13:55:03.284  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -468883689 is not increasing. Prev timestamp -468883689
+12-10 13:55:03.395  3449  3449 D DeferrableSurface: surface closed,  useCount=2 closed=true androidx.camera.core.SurfaceRequest$2@5195e79
+12-10 13:55:03.395  3449  3449 D DeferrableSurface: surface closed,  useCount=0 closed=true androidx.camera.core.processing.SurfaceEdge$SettableSurface@a2c77d
+12-10 13:55:03.395  3449  3449 D DeferrableSurface: Surface terminated[total_surfaces=2, used_surfaces=2](androidx.camera.core.processing.SurfaceEdge$SettableSurface@a2c77d}
+12-10 13:55:03.395  3449  3449 D DeferrableSurface: use count-1,  useCount=1 closed=true androidx.camera.core.SurfaceRequest$2@5195e79
+12-10 13:55:03.395  3449  3449 D DeferrableSurface: surface closed,  useCount=1 closed=true androidx.camera.core.impl.ImmediateSurface@46121ca
+12-10 13:55:03.395  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Use cases [androidx.camera.core.Preview-4aec94df-b9ec-48ee-b708-497aa6695b5d7399489, androidx.camera.core.ImageAnalysis-86dadb18-bab2-4716-99ef-00de5b92b6ae169664998] now DETACHED for camera
+12-10 13:55:03.395  3449  3578 D UseCaseAttachState: All use case: [] for camera: 0
+12-10 13:55:03.395  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state OPENED
+12-10 13:55:03.401  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:55:03.401  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Closing camera.
+12-10 13:55:03.401  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: OPENED --> CLOSING
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         CLOSING               
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:55:03.402  3449  3578 D CameraStateRegistry: Open count: 1 (Max allowed: 1)
+12-10 13:55:03.402  3449  3578 D CameraStateMachine: New public camera state CameraState{type=CLOSING, error=null} from CLOSING and null
+12-10 13:55:03.402  3449  3449 I CargoKey: numpad shown after single scan
+12-10 13:55:03.402  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=CLOSING, error=null}
+12-10 13:55:03.403  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Resetting Capture Session
+12-10 13:55:03.403  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Releasing session in state CLOSING
+12-10 13:55:03.403  3449  3578 D CaptureSession: onSessionFinished()
+12-10 13:55:03.421  1687  3646 W EmulatedCamera_QemuCamera3: flush: Not implemented; ignored
+12-10 13:55:03.423  1758  1846 E Camera3-Stream: returnBuffer: Stream 1: timestamp -468716351 is not increasing. Prev timestamp -468716351
+12-10 13:55:03.423  1758  1846 E Camera3-Stream: returnBuffer: Stream 0: timestamp -468716351 is not increasing. Prev timestamp -468716351
+12-10 13:55:03.438  3449  3449 D StreamStateObserver: Update Preview stream state to IDLE
+12-10 13:55:03.501  1758  1758 I Camera3-Device: disconnectImpl: E
+12-10 13:55:03.501  1758  1758 I CameraLatencyHistogram: ProcessCaptureRequest latency histogram (168) samples:
+12-10 13:55:03.501  1758  1758 I CameraLatencyHistogram:        40     80    120    160    200    240    280    320    360    inf (max ms)
+12-10 13:55:03.501  1758  1758 I CameraLatencyHistogram:      83.93   15.48   0.60   0.00   0.00   0.00   0.00   0.00   0.00   0.00 (%)
+12-10 13:55:03.567  1758  1758 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (168) samples:
+12-10 13:55:03.567  1758  1758 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-10 13:55:03.567  1758  1758 I CameraLatencyHistogram:      95.24   2.98   0.00   0.60   1.19   0.00   0.00   0.00   0.00   0.00 (%)
+12-10 13:55:03.568  1758  1758 I CameraLatencyHistogram: Stream 1 dequeueBuffer latency histogram (168) samples:
+12-10 13:55:03.568  1758  1758 I CameraLatencyHistogram:         5     10     15     20     25     30     35     40     45    inf (max ms)
+12-10 13:55:03.568  1758  1758 I CameraLatencyHistogram:      93.45   1.19   1.19   2.38   0.60   0.00   0.00   0.00   0.00   1.19 (%)
+12-10 13:55:03.568  1758  1758 I Camera3-Device: disconnectImpl: X
+12-10 13:55:03.569  1758  1758 I CameraService: disconnect: Disconnected client for camera 0 for PID 3449
+12-10 13:55:03.587  3449  3578 D UseCaseAttachState: Active and attached use case: [] for camera: 0
+12-10 13:55:03.587  3449  3578 D DeferrableSurface: use count-1,  useCount=0 closed=true androidx.camera.core.SurfaceRequest$2@5195e79
+12-10 13:55:03.588  3449  3578 D DeferrableSurface: Surface no longer in use[total_surfaces=2, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@5195e79}
+12-10 13:55:03.588  3449  3578 D DeferrableSurface: Surface terminated[total_surfaces=1, used_surfaces=1](androidx.camera.core.SurfaceRequest$2@5195e79}
+12-10 13:55:03.588  3449  3578 D DeferrableSurface: use count-1,  useCount=0 closed=true androidx.camera.core.impl.ImmediateSurface@46121ca
+12-10 13:55:03.588  3449  3578 D DeferrableSurface: Surface no longer in use[total_surfaces=1, used_surfaces=0](androidx.camera.core.impl.ImmediateSurface@46121ca}
+12-10 13:55:03.588  3449  3578 D DeferrableSurface: Surface terminated[total_surfaces=0, used_surfaces=0](androidx.camera.core.impl.ImmediateSurface@46121ca}
+12-10 13:55:03.588  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} CameraDevice.onClosed()
+12-10 13:55:03.588  3449  3578 D Camera2CameraImpl: {Camera@aee1f02[id=0]} Transitioning camera internal state: CLOSING --> INITIALIZED
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: Recalculating open cameras:
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: Camera                                       State                 
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: Camera@aee1f02[id=0]                         CLOSED                
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: -------------------------------------------------------------------
+12-10 13:55:03.588  3449  3578 D CameraStateRegistry: Open count: 0 (Max allowed: 1)
+12-10 13:55:03.588  3449  3578 D CameraStateMachine: New public camera state CameraState{type=CLOSED, error=null} from CLOSED and null
+12-10 13:55:03.589  3449  3578 D CameraStateMachine: Publishing new public camera state CameraState{type=CLOSED, error=null}
+12-10 13:55:03.589  3449  3449 D TextureViewImpl: Safe to release surface.
+12-10 13:55:03.595  3449  3462 I z.bulaevo.carg: NativeAlloc concurrent copying GC freed 29262(2022KB) AllocSpace objects, 1(864KB) LOS objects, 49% free, 3018KB/6037KB, paused 37.826ms total 175.352ms
+12-10 13:55:03.596  1758  1758 I Camera3-Device: disconnectImpl: E
+12-10 13:55:03.596  1758  1758 I Camera2ClientBase: Closed Camera 0. Client was: kz.bulaevo.cargo (PID 3449, UID 10116)
+12-10 13:55:03.596  1758  1758 I Camera3-Device: disconnectImpl: E
+12-10 13:55:03.648  3449  3572 D TransportRuntime.SQLiteEventStore: Storing event with priority=VERY_LOW, name=FIREBASE_ML_SDK for destination cct
+12-10 13:55:03.653  3449  3572 D TransportRuntime.JobInfoScheduler: Upload for context TransportContext(cct, VERY_LOW, MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy5nb29nbGVhcGlzLmNvbS92MGNjL2xvZy9iYXRjaD9mb3JtYXQ9anNvbl9wcm90bzNc) is already scheduled. Returning...
+12-10 13:55:03.660  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:04.233  1685  3520 W audio_hw_generic: Hardware backing HAL too slow, could only write 0 of 661 frames
+12-10 13:55:05.760  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:05.764  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:55:05.764  3666  3666 W Gralloc3: mapper 3.x is not supported
+12-10 13:55:05.769  3666  3666 D HostConnection: createUnique: call
+12-10 13:55:05.771  3666  3666 D HostConnection: HostConnection::get() New Host Connection established 0x79125cf685a0, tid 3666
+12-10 13:55:05.772  3666  3666 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:05.774  3666  3666 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:55:05.774  3666  3666 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:55:05.786  3666  3666 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:55:05.786  3666  3666 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
+12-10 13:55:05.940  3449  3449 I CargoKey: debug cmd: series
+12-10 13:55:05.958  3449  3449 I CargoKey: debug cmd: set_link
+12-10 13:55:05.960  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:06.074  1685  1685 W audio_hw_generic: Not supplying enough data to HAL, expected position 554145 , only wrote 416430
+12-10 13:55:06.161  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:07.009  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.019  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:55:07.019  3680  3680 W Gralloc3: mapper 3.x is not supported
+12-10 13:55:07.024  3680  3680 D HostConnection: createUnique: call
+12-10 13:55:07.024  3680  3680 D HostConnection: HostConnection::get() New Host Connection established 0x72615f66c5a0, tid 3680
+12-10 13:55:07.028  3680  3680 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:07.028  3680  3680 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:55:07.028  3680  3680 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:55:07.039  3680  3680 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:55:07.040  3680  3680 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
+12-10 13:55:07.213  3449  3449 I CargoKey: debug cmd: link
+12-10 13:55:07.214  1916  2151 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https://example.com/... flg=0x10000000 pkg=com.android.chrome (has extras)} from uid 10116
+12-10 13:55:07.214  1916  2151 I ActivityTaskManager: START u0 {act=android.intent.action.VIEW cat=[android.intent.category.BROWSABLE] dat=https://example.com/... flg=0x10000000 cmp=org.chromium.webview_shell/.WebViewBrowserActivity (has extras)} from uid 10116
+12-10 13:55:07.218  3449  3449 I CargoKey: link opened: 1 https://example.com/ via default
+12-10 13:55:07.220  1916  2707 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.220  1916  2707 I chatty  : uid=1000(system) Binder:1916_C identical 18 lines
+12-10 13:55:07.220  1916  2707 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.222  1916  1939 E system_server: Invalid ID 0x00000000.
+12-10 13:55:07.234  1665  1665 D Zygote  : Forked child process 3687
+12-10 13:55:07.235  1916  1945 I ActivityManager: Start proc 3687:org.chromium.webview_shell/u0a104 for activity {org.chromium.webview_shell/org.chromium.webview_shell.WebViewBrowserActivity}
+12-10 13:55:07.242  3687  3687 W m.webview_shel: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 13:55:07.266  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.266  1916  2707 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.275  1916  2707 I chatty  : uid=1000(system) Binder:1916_C identical 28 lines
+12-10 13:55:07.275  1916  2707 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.318  3687  3687 I m.webview_shel: The ClassLoaderContext is a special shared library.
+12-10 13:55:07.319  3687  3687 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-10 13:55:07.319  3687  3687 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.manager-V1.0-java.jar
+12-10 13:55:07.319  3687  3687 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.hidl.base-V1.0-java.jar
+12-10 13:55:07.320  3687  3687 I m.webview_shel: The ClassLoaderContext is a special shared library.
+12-10 13:55:07.321  3687  3687 I m.webview_shel: The ClassLoaderContext is a special shared library.
+12-10 13:55:07.343  1731  1809 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:55:07.344  1731  1809 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:55:07.352  3687  3710 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-10 13:55:07.353  3687  3687 I WebViewFactory: Loading com.android.webview version 74.0.3729.185 (code 373018565)
+12-10 13:55:07.357  3687  3687 I m.webview_shel: The ClassLoaderContext is a special shared library.
+12-10 13:55:07.359  3687  3710 W libc    : Unable to set property "qemu.gles" to "1": connection failed; errno=13 (Permission denied)
+12-10 13:55:07.377  3687  3710 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-10 13:55:07.378  3687  3710 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-10 13:55:07.379  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.383  1916  1939 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-10 13:55:07.383  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:07.392  3687  3710 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-10 13:55:07.417  1731  1955 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (654 us)
+12-10 13:55:07.418  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.489  1916  1938 W system_server: Long monitor contention with owner android.anim (1939) at void com.android.server.wm.WindowSurfacePlacer.lambda$new$0$WindowSurfacePlacer()(WindowSurfacePlacer.java:61) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 113ms
+12-10 13:55:07.510  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.535  3687  3687 I cr_LibraryLoader: Time to load native libraries: 0 ms (timestamps 5968-5968)
+12-10 13:55:07.560  3687  3687 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-10 13:55:07.560  3687  3687 I cr_LibraryLoader: Expected native library version number "74.0.3729.185", actual native library version number "74.0.3729.185"
+12-10 13:55:07.565  1666  1666 D Zygote  : Forked child process 3716
+12-10 13:55:07.573  1916  1945 I ActivityManager: Start proc 3716:com.android.webview:webview_service/u0a105 for service {com.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-10 13:55:07.580  3716  3716 W webview_servic: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 13:55:07.581  3687  3722 W cr_ChildProcLH: Create a new ChildConnectionAllocator with package name = com.android.webview, sandboxed = true
+12-10 13:55:07.587  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:07.613  3727  3727 W ProcessService: Unexpected CPU variant for X86 using defaults: x86_64
+12-10 13:55:07.635  3687  3687 I cr_BrowserStartup: Initializing chromium process, singleProcess=false
+12-10 13:55:07.637  2271  2271 D Zygote  : Forked child process 3727
+12-10 13:55:07.639  1916  1945 I ActivityManager: Start proc 3727:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0/u0ai9000 for  {org.chromium.webview_shell/org.chromium.content.app.SandboxedProcessService0}
+12-10 13:55:07.652  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:07.652  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:07.662  3687  3687 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/org.chromium.webview_shell/cache/WebView/Crashpad: No such file or directory (2)
+12-10 13:55:07.662  3687  3687 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/org.chromium.webview_shell/cache/WebView/Crashpad: No such file or directory (2)
+12-10 13:55:07.666  1731  1955 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:55:07.672  3727  3727 I LoadedApk: No resource references to update in package com.android.webview
+12-10 13:55:07.673  1731  1955 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-10 13:55:07.673  3727  3727 I cr_ChildProcessService: Creating new ChildProcessService pid=3727
+12-10 13:55:07.674  1916  3751 D libEGL  : Emulator has host GPU support, qemu.gles is set to 1.
+12-10 13:55:07.678  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:07.678  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:07.685  3716  3716 I webview_servic: The ClassLoaderContext is a special shared library.
+12-10 13:55:07.687  1916  3751 W libc    : Unable to set property "qemu.gles" to "1": error code: 0x18
+12-10 13:55:07.687  1916  3751 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-10 13:55:07.688  1916  3751 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-10 13:55:07.688  1916  3751 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-10 13:55:07.703  1916  3751 D HostConnection: HostConnection::get() New Host Connection established 0x7e00c97d9fc0, tid 3751
+12-10 13:55:07.703  1916  3751 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:07.708  3716  3716 I LoadedApk: No resource references to update in package com.android.webview
+12-10 13:55:07.736  1916  3751 D EGL_emulation: eglCreateContext: 0x7e00c97da100: maj 3 min 0 rcv 3
+12-10 13:55:07.737  1916  3751 D EGL_emulation: eglMakeCurrent: 0x7e00c97da100: ver 3 0 (tinfo 0x7e00cfe72b00)
+12-10 13:55:07.746  1916  2151 D ConnectivityService: requestNetwork for uid/pid:10104/3687 NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ]
+12-10 13:55:07.747  2311  2311 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.747  1916  2025 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.747  1916  2025 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=16, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.753  2558  2587 I droid.launcher: NativeAlloc concurrent copying GC freed 20190(1134KB) AllocSpace objects, 11(1056KB) LOS objects, 49% free, 2781KB/5562KB, paused 538us total 255.075ms
+12-10 13:55:07.784  3687  3756 W cr_media: Requires BLUETOOTH permission
+12-10 13:55:07.800  3687  3754 E cr_SBApiBridge: Failed to init handler: Attempt to invoke virtual method 'java.lang.reflect.Constructor java.lang.Class.getDeclaredConstructor(java.lang.Class[])' on a null object reference
+12-10 13:55:07.803  3687  3772 D HostConnection: HostConnection::get() New Host Connection established 0x7e00d49d5d00, tid 3772
+12-10 13:55:07.825  1916  3602 D ConnectivityService: requestNetwork for uid/pid:10104/3687 NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ]
+12-10 13:55:07.829  1916  2025 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.829  1916  2025 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.843  2311  2311 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=18, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10104] ] with score 60 and serial -1
+12-10 13:55:07.845  3727  3755 I cr_LibraryLoader: Time to load native libraries: 0 ms (timestamps 6278-6278)
+12-10 13:55:07.901  3687  3772 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:07.934  3687  3772 D EGL_emulation: eglCreateContext: 0x7e00d49d5ee0: maj 3 min 0 rcv 3
+12-10 13:55:07.935  3687  3772 D EGL_emulation: eglMakeCurrent: 0x7e00d49d5ee0: ver 3 0 (tinfo 0x7e00d488f280)
+12-10 13:55:07.947  3687  3708 D HostConnection: HostConnection::get() New Host Connection established 0x7e00d234fd80, tid 3708
+12-10 13:55:07.949  3687  3708 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:07.951  3687  3708 D EGL_emulation: eglCreateContext: 0x7e00d234fec0: maj 3 min 0 rcv 3
+12-10 13:55:07.952  3687  3708 D EGL_emulation: eglMakeCurrent: 0x7e00d234fec0: ver 3 0 (tinfo 0x7e011fa18de0)
+12-10 13:55:07.959  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.969  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:55:07.969  3687  3708 W Gralloc3: mapper 3.x is not supported
+12-10 13:55:07.972  3687  3708 D HostConnection: createUnique: call
+12-10 13:55:07.978  3687  3708 D HostConnection: HostConnection::get() New Host Connection established 0x7e00d23a0000, tid 3708
+12-10 13:55:07.979  3687  3708 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:07.984  3687  3708 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:55:07.984  3687  3708 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff6cb000 size 0x2000
+12-10 13:55:07.992  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:07.995  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:08.014  3727  3755 I chromium: [INFO:library_loader_hooks.cc(50)] Chromium logging enabled: level = 0, default verbosity = 0
+12-10 13:55:08.014  3727  3755 I cr_LibraryLoader: Expected native library version number "74.0.3729.185", actual native library version number "74.0.3729.185"
+12-10 13:55:08.031  3687  3759 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-10 13:55:08.040  3687  3708 D EGL_emulation: eglMakeCurrent: 0x7e00d234fec0: ver 3 0 (tinfo 0x7e011fa18de0)
+12-10 13:55:08.070  3687  3772 I VideoCapabilities: Unsupported profile 4 for video/mp4v-es
+12-10 13:55:08.072  3687  3772 W cr_MediaCodecUtil: HW encoder for video/avc is not available on this device.
+12-10 13:55:08.080  2064  2075 I ndroid.systemu: NativeAlloc concurrent copying GC freed 22769(1357KB) AllocSpace objects, 2(104KB) LOS objects, 49% free, 5159KB/10MB, paused 591us total 542.098ms
+12-10 13:55:08.139  3716  3779 W webview_servic: Verification of int com.android.org.conscrypt.SSLUtils.unsignedShort(short) took 105.071ms
+12-10 13:55:08.232  1916  1929 I system_server: NativeAlloc concurrent copying GC freed 51545(3314KB) AllocSpace objects, 27(796KB) LOS objects, 42% free, 6963KB/11MB, paused 14.660ms total 460.683ms
+12-10 13:55:07.340  3687  3687 W RenderThread: type=1400 audit(0.0:27): avc: denied { write } for name="property_service" dev="tmpfs" ino=6825 scontext=u:r:untrusted_app_27:s0:c104,c256,c512,c768 tcontext=u:object_r:property_socket:s0 tclass=sock_file permissive=0 app=org.chromium.webview_shell
+12-10 13:55:08.317  3716  3779 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-10 13:55:08.436  3687  3772 D EGL_emulation: eglCreateContext: 0x7e00d1ccaa80: maj 3 min 0 rcv 3
+12-10 13:55:08.438  3687  3772 D EGL_emulation: eglMakeCurrent: 0x7e00d1ccaa80: ver 3 0 (tinfo 0x7e00d488f280)
+12-10 13:55:08.529  1916  1937 I DropBoxManagerService: add tag=system_app_strictmode isTagEnabled=true flags=0x2
+12-10 13:55:08.577  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.577  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.583  3687  3708 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.583  3687  3708 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.589  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.589  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:08.717  3716  3779 I cr_VariationsSeedFetch: Fetched first run seed in 686 ms
+12-10 13:55:08.722  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:08.722  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:08.731  1916  2707 I ActivityManager: Killing 2458:com.android.deskclock/u0a109 (adj 985): empty #17
+12-10 13:55:08.744  3687  3708 I OpenGLRenderer: Davey! duration=951ms; Flags=1, IntendedVsync=76226278817, Vsync=76359612145, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=76366041100, AnimationStart=76366075490, PerformTraversalsStart=76366114260, DrawStart=76430244980, SyncQueued=76472908770, SyncStart=76473594470, IssueDrawCommandsStart=76473651270, SwapBuffers=77121576350, FrameCompleted=77178016850, DequeueBufferDuration=65000, QueueBufferDuration=585000, 
+12-10 13:55:08.746  3449  3572 D TransportRuntime.CctTransportBackend: Making request to: https://firebaselogging.googleapis.com/v0cc/log/batch?format=json_proto3
+12-10 13:55:08.755  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:08.755  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:08.776  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.779  1665  1665 I Zygote  : Process 2458 exited due to signal 9 (Killed)
+12-10 13:55:08.805  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.809  1916  3796 I chatty  : uid=1000 system_server identical 1 line
+12-10 13:55:08.817  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.820  1916  1946 I libprocessgroup: Successfully killed process cgroup uid 10109 pid 2458 in 83ms
+12-10 13:55:08.823  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:08.823  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:08.826  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.831  1916  3796 I chatty  : uid=1000 system_server identical 1 line
+12-10 13:55:08.831  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.833  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:08.833  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:08.836  1916  1943 E memtrack: Couldn't load memtrack module
+12-10 13:55:08.836  1916  1943 W android.os.Debug: failed to get memory consumption info: -1
+12-10 13:55:08.840  1916  1943 I ActivityTaskManager: Displayed org.chromium.webview_shell/.WebViewBrowserActivity: +1s559ms
+12-10 13:55:08.848  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.867  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:08.872  3687  3687 I Choreographer: Skipped 55 frames!  The application may be doing too much work on its main thread.
+12-10 13:55:08.900  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:08.914  3687  3708 I OpenGLRenderer: Davey! duration=971ms; Flags=0, IntendedVsync=76376316654, Vsync=77292983284, OldestInputEvent=9223372036854775807, NewestInputEvent=0, HandleInputStart=77305699410, AnimationStart=77305736660, PerformTraversalsStart=77307526190, DrawStart=77307619140, SyncQueued=77309438420, SyncStart=77309706390, IssueDrawCommandsStart=77309742480, SwapBuffers=77329877560, FrameCompleted=77348012050, DequeueBufferDuration=56000, QueueBufferDuration=791000, 
+12-10 13:55:08.914  3449  3572 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-10 13:55:08.976  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.102  1916  3796 I chatty  : uid=1000 system_server identical 11 lines
+12-10 13:55:09.115  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.116  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:09.139  3687  3772 I chatty  : uid=10104(org.chromium.webview_shell) Chrome_InProcGp identical 2 lines
+12-10 13:55:09.139  3687  3772 E eglCodecCommon: glUtilsParamSize: unknow param 0x000088ef
+12-10 13:55:09.149  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.153  3687  3772 E chromium: [ERROR:raster_decoder.cc(2126)] [.RenderWorker-0xd7897800]GL ERROR :GL_INVALID_VALUE : glRasterCHROMIUM: Invalid font buffer.
+12-10 13:55:09.153  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.158  1916  3796 I chatty  : uid=1000 system_server identical 3 lines
+12-10 13:55:09.162  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.163  3687  3772 E chromium: [ERROR:raster_decoder.cc(2161)] [.RenderWorker-0xd7897800]GL ERROR :GL_INVALID_OPERATION : glRasterCHROMIUM: RasterCHROMIUM: serialization failure
+12-10 13:55:09.167  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.314  1916  3796 I chatty  : uid=1000 system_server identical 44 lines
+12-10 13:55:09.316  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.377  3449  3572 I TransportRuntime.CctTransportBackend: Status Code: 200
+12-10 13:55:09.377  3449  3572 I TransportRuntime.CctTransportBackend: Content-Type: application/json; charset=UTF-8
+12-10 13:55:09.377  3449  3572 I TransportRuntime.CctTransportBackend: Content-Encoding: gzip
+12-10 13:55:09.378  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.638  1916  3796 I chatty  : uid=1000 system_server identical 17 lines
+12-10 13:55:09.639  1916  3796 I system_server: The ClassLoaderContext is a special shared library.
+12-10 13:55:09.640  1916  3796 I BackgroundDexOptService: Pinning optimized code {}
+12-10 13:55:09.713  3687  3687 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-10 13:55:09.946  3687  3772 E chromium: [ERROR:raster_decoder.cc(2126)] [.RenderWorker-0xd7897800]GL ERROR :GL_INVALID_VALUE : glRasterCHROMIUM: Invalid font buffer.
+12-10 13:55:10.761  1916  2506 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-10 13:55:09.983  3687  3772 I chatty  : uid=10104(org.chromium.webview_shell) Chrome_InProcGp identical 1 line
+12-10 13:55:09.992  3687  3772 E chromium: [ERROR:raster_decoder.cc(2126)] [.RenderWorker-0xd7897800]GL ERROR :GL_INVALID_VALUE : glRasterCHROMIUM: Invalid font buffer.
+12-10 13:55:12.131  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:12.144  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:55:12.144  3804  3804 W Gralloc3: mapper 3.x is not supported
+12-10 13:55:12.148  3804  3804 D HostConnection: createUnique: call
+12-10 13:55:12.149  3804  3804 D HostConnection: HostConnection::get() New Host Connection established 0x7d117100a5a0, tid 3804
+12-10 13:55:12.150  3804  3804 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:12.150  3804  3804 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:55:12.151  3804  3804 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff1ee000 size 0x2000
+12-10 13:55:12.164  3804  3804 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:55:12.164  3804  3804 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
+12-10 13:55:12.507  1916  2619 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=kz.bulaevo.cargo/.MainActivity} from uid 2000
+12-10 13:55:12.512  1916  2684 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:12.514  1916  2684 I chatty  : uid=1000(system) Binder:1916_B identical 38 lines
+12-10 13:55:12.514  1916  2684 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:12.594  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:12.621  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:12.625  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:12.646  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:12.654  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:12.656  1916  1939 I chatty  : uid=1000(system) android.anim identical 18 lines
+12-10 13:55:12.656  1916  1939 W InputReader: Device has associated, but no associated display id.
+12-10 13:55:12.660  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:12.750  1916  3751 D HostConnection: HostConnection::get() New Host Connection established 0x7e00c97d9fc0, tid 3751
+12-10 13:55:12.751  3687  3708 D EGL_emulation: eglMakeCurrent: 0x7e00d234fec0: ver 3 0 (tinfo 0x7e011fa18de0)
+12-10 13:55:12.752  1916  3751 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:12.754  1916  3751 D EGL_emulation: eglCreateContext: 0x7e00c97da100: maj 3 min 0 rcv 3
+12-10 13:55:12.755  1916  3751 D EGL_emulation: eglMakeCurrent: 0x7e00c97da100: ver 3 0 (tinfo 0x7e00cfe72b00)
+12-10 13:55:12.891  2558  2587 I droid.launcher: NativeAlloc concurrent copying GC freed 696(70KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2759KB/5519KB, paused 80.762ms total 132.140ms
+12-10 13:55:12.954  2064  2075 I ndroid.systemu: NativeAlloc concurrent copying GC freed 1672(186KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 5068KB/10136KB, paused 485us total 136.882ms
+12-10 13:55:13.011  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:15.528  1916  2506 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-10 13:55:13.161  3449  3478 D EGL_emulation: eglMakeCurrent: 0x7e00d43e8100: ver 3 0 (tinfo 0x7e011dd5a300)
+12-10 13:55:15.599  1710  1733 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 9592832
+12-10 13:55:15.612  1568  1568 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@3.0::IMapper/default in either framework or device manifest.
+12-10 13:55:15.612  3816  3816 W Gralloc3: mapper 3.x is not supported
+12-10 13:55:15.616  3816  3816 D HostConnection: createUnique: call
+12-10 13:55:15.617  3816  3816 D HostConnection: HostConnection::get() New Host Connection established 0x7581024cb5a0, tid 3816
+12-10 13:55:15.618  3816  3816 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-10 13:55:15.618  3816  3816 D eglCodecCommon: allocate: Ask for block of size 0x1000
+12-10 13:55:15.618  3816  3816 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3ff1ee000 size 0x2000
+12-10 13:55:15.628  3816  3816 D eglCodecCommon: allocate: Ask for block of size 0x926000
+12-10 13:55:15.629  3816  3816 D eglCodecCommon: allocate: ioctl allocate returned offset 0x3fe8c9000 size 0x927000
